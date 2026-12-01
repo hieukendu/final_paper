@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/visolex_resources/data/train.csv",
+  "source_path": "data/train.csv",
+  "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/data/train.csv",
+  "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+  "status": "downloaded",
+  "bytes": 4674368,
+  "sha256": "a6be26bcd84545079d4a09fdc7cccb111878d56743d087f3fac5506acc698575",
+  "downloaded_at_utc": "2026-12-01T02:28:01.533942+00:00"
+}

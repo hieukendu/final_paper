@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/vigoemotions_github/corpus/train.csv",
+  "source_path": "corpus/train.csv",
+  "url": "https://raw.githubusercontent.com/ricardo-tran/ViGoEmotions/09b082d829920d08ab3c24535fbc730a5f377a14/corpus/train.csv",
+  "revision": "09b082d829920d08ab3c24535fbc730a5f377a14",
+  "status": "downloaded",
+  "bytes": 1748331,
+  "sha256": "9abcb2b7d9fadd9da043a3af43e8ee569f7099d87d20daf39a69e7e1a76c5624",
+  "downloaded_at_utc": "2026-12-01T02:29:41.915230+00:00"
+}

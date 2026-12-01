@@ -1,0 +1,37 @@
+﻿example_id,focus_field,text,illustrative_focus_label,illustrative_intended_polarity,explanation,provenance,exclude_from_dataset
+guidance_implicit_1,implicit,"Máy vừa mua hôm qua, hôm nay đã phải mang đi bảo hành.",1,negative,"Tình huống hỏng sớm hàm ý thái độ âm, không có từ chê trực tiếp.",authored_guidance_not_real_human_gold,yes
+guidance_implicit_2,implicit,Đến lượt mình thì vé đã bán hết từ sáng.,1,negative,Bối cảnh trong câu cho thấy người nói lỡ cơ hội mong muốn.,authored_guidance_not_real_human_gold,yes
+guidance_implicit_3,implicit,"Hộp bánh vừa mở, cả nhà đã tranh nhau lấy thêm phần nữa.",1,positive,Hành vi muốn thêm bánh hàm ý thích mà không có từ khen trực tiếp.,authored_guidance_not_real_human_gold,yes
+guidance_implicit_4,implicit,Sản phẩm này rất tốt.,0,positive,Phán xét tích cực được nói trực tiếp.,authored_guidance_not_real_human_gold,yes
+guidance_implicit_5,implicit,Tôi không thích cách phục vụ này.,0,negative,Thái độ âm được diễn đạt trực tiếp.,authored_guidance_not_real_human_gold,yes
+guidance_implicit_6,implicit,Cửa hàng mở cửa lúc mấy giờ?,0,neutral,"Câu hỏi thông tin, chưa thể hiện thái độ dương/âm.",authored_guidance_not_real_human_gold,yes
+guidance_sarcasm_1,sarcasm,"Mạng nhanh ghê, gửi một ảnh hết nửa giờ.",1,negative,Lời khen tốc độ đối nghịch kết quả chậm trong chính câu.,authored_guidance_not_real_human_gold,yes
+guidance_sarcasm_2,sarcasm,"Phục vụ tận tình thật, gọi năm lần vẫn chẳng ai tới.",1,negative,Lời khen bị bác bởi chi tiết không được phục vụ.,authored_guidance_not_real_human_gold,yes
+guidance_sarcasm_3,sarcasm,"Đúng là giao hàng thần tốc, chờ hết mùa rồi mới nhận được.",1,negative,Khen nhanh nhưng nội dung cho thấy giao rất chậm.,authored_guidance_not_real_human_gold,yes
+guidance_sarcasm_4,sarcasm,"Thi đậu rồi, vui quá =))",0,positive,Emoji một mình không chứng minh polarity flip.,authored_guidance_not_real_human_gold,yes
+guidance_sarcasm_5,sarcasm,Dịch vụ này quá tệ.,0,negative,"Lời chê trực tiếp, không đảo polarity.",authored_guidance_not_real_human_gold,yes
+guidance_sarcasm_6,sarcasm,Bức ảnh đẹp quá!,0,positive,Không có căn cứ trong câu để hiểu lời khen theo nghĩa trái dấu.,authored_guidance_not_real_human_gold,yes
+guidance_irony_1,irony,Biển ghi cấm đỗ xe mà xe của người gác biển lại đỗ ngay dưới đó.,1,negative,Hành vi trái đúng điều được quy định/kỳ vọng.,authored_guidance_not_real_human_gold,yes
+guidance_irony_2,irony,Khóa học quản lý thời gian bắt đầu muộn một tiếng.,1,negative,Nội dung khóa học đối nghịch cách tổ chức.,authored_guidance_not_real_human_gold,yes
+guidance_irony_3,irony,Ứng dụng tiết kiệm pin vừa mở lên đã làm máy hết pin.,1,negative,Kết quả trái mục đích được nói rõ trong câu.,authored_guidance_not_real_human_gold,yes
+guidance_irony_4,irony,Hôm nay trời mưa.,0,neutral,Một sự kiện chưa có đối lập kỳ vọng.,authored_guidance_not_real_human_gold,yes
+guidance_irony_5,irony,Tôi đã đến đúng giờ.,0,neutral,Chưa có incongruity trong câu.,authored_guidance_not_real_human_gold,yes
+guidance_irony_6,irony,"Bất ngờ thật, tôi trúng một phần quà.",0,positive,Ngạc nhiên không tự động là irony.,authored_guidance_not_real_human_gold,yes
+guidance_idiom_1,idiom,Chuyện này đúng là nước đổ đầu vịt.,1,negative,Thành ngữ được dùng theo nghĩa không tiếp thu.,authored_guidance_not_real_human_gold,yes
+guidance_idiom_2,idiom,"Sau bao lần bị lừa, giờ tôi chim phải cành cong rồi.",1,negative,Cụm cố định diễn tả tâm lý dè chừng.,authored_guidance_not_real_human_gold,yes
+guidance_idiom_3,idiom,Bài toán này với bạn ấy chỉ là một miếng bánh.,1,positive,Miếng bánh được dùng phi nghĩa đen để nói rất dễ.,authored_guidance_not_real_human_gold,yes
+guidance_idiom_4,idiom,Mẹ cắt một miếng bánh cho em.,0,neutral,Miếng bánh là đồ ăn thật.,authored_guidance_not_real_human_gold,yes
+guidance_idiom_5,idiom,Tôi đổ nước vào chiếc cốc.,0,neutral,Hành động theo nghĩa đen.,authored_guidance_not_real_human_gold,yes
+guidance_idiom_6,idiom,Tôi không đồng ý với bạn.,0,negative,Chưa có thành ngữ hoặc hình ảnh phi nghĩa đen.,authored_guidance_not_real_human_gold,yes
+guidance_code_switch_1,code_switch,Bài này có vibe rất hợp mùa hè.,1,positive,vibe là English content word theo quy ước v1.,authored_guidance_not_real_human_gold,yes
+guidance_code_switch_2,code_switch,Tối nay phải chạy cho kịp deadline.,1,neutral,"deadline được tính là từ nội dung, không dịch trước khi label.",authored_guidance_not_real_human_gold,yes
+guidance_code_switch_3,code_switch,"GG anh em, trận này phối hợp quá ổn.",1,positive,"GG mang nội dung good game, được tính theo rubric đã khóa.",authored_guidance_not_real_human_gold,yes
+guidance_code_switch_4,code_switch,"OK, mình sẽ gửi sau.",0,neutral,OK nằm trong ngoại lệ cố định của v1.,authored_guidance_not_real_human_gold,yes
+guidance_code_switch_5,code_switch,Mình vừa cài Facebook.,0,neutral,Tên nền tảng tự nó không tạo code-switch.,authored_guidance_not_real_human_gold,yes
+guidance_code_switch_6,code_switch,Máy có cổng USB và kết nối WiFi.,0,neutral,Các viết tắt kỹ thuật này nằm trong ngoại lệ cố định.,authored_guidance_not_real_human_gold,yes
+guidance_mocking_1,mocking,"Vị chuyên gia ấy đếm đến ba cũng còn nhầm, tài thật.",1,negative,Có đối tượng bị giễu qua việc gọi chuyên gia và châm chọc năng lực.,authored_guidance_not_real_human_gold,yes
+guidance_mocking_2,mocking,"Tôi giỏi tiết kiệm ghê, lương vừa về đã sạch ví.",1,negative,Tự trào hành vi chi tiêu của bản thân.,authored_guidance_not_real_human_gold,yes
+guidance_mocking_3,mocking,Đội này đá như đang đi dạo trong công viên.,1,negative,Giễu cách chơi bóng bằng so sánh hạ thấp.,authored_guidance_not_real_human_gold,yes
+guidance_mocking_4,mocking,Bạn sửa đoạn này giúp mình nhé.,0,neutral,"Yêu cầu bình thường, không giễu nhại.",authored_guidance_not_real_human_gold,yes
+guidance_mocking_5,mocking,Tôi rất giận vì bạn đến muộn.,0,negative,Giận trực tiếp không tự động là mocking.,authored_guidance_not_real_human_gold,yes
+guidance_mocking_6,mocking,Nhóm mình hoàn thành công việc đúng hạn.,0,positive,Không có đối tượng bị chế giễu.,authored_guidance_not_real_human_gold,yes

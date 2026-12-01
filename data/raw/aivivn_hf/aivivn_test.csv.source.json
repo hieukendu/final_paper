@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/aivivn_hf/aivivn_test.csv",
+  "source_path": "aivivn_test.csv",
+  "url": "https://huggingface.co/datasets/HelloWorld2307/aivivn_test/resolve/80d7042802aa5014a72da466f7f661c49e8ca6cf/aivivn_test.csv",
+  "revision": "80d7042802aa5014a72da466f7f661c49e8ca6cf",
+  "status": "downloaded",
+  "bytes": 1414682,
+  "sha256": "e1e0b1e4d4eafe02dc86851289cbeedc08c054fb9e9b26b2d66d5f8d46d67e23",
+  "downloaded_at_utc": "2026-12-01T02:27:56.740330+00:00"
+}

@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/vigoemotions_github/annotation/llm_guideline_official.md",
+  "source_path": "annotation/llm_guideline_official.md",
+  "url": "https://raw.githubusercontent.com/ricardo-tran/ViGoEmotions/09b082d829920d08ab3c24535fbc730a5f377a14/annotation/llm_guideline_official.md",
+  "revision": "09b082d829920d08ab3c24535fbc730a5f377a14",
+  "status": "downloaded",
+  "bytes": 6457,
+  "sha256": "47777588d9b61e1f12c7ca59889848eb03584b770ab2dc7953f63c8a78fb8972",
+  "downloaded_at_utc": "2026-12-01T02:29:39.753304+00:00"
+}

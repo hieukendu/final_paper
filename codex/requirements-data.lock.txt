@@ -1,0 +1,11 @@
+numpy==2.3.5
+pandas==3.0.3
+pyarrow==24.0.0
+requests==2.34.2
+python-dotenv==1.2.2
+scipy==1.18.0
+scikit-learn==1.8.0
+rapidfuzz==3.14.5
+datasketch==2.0.0
+iterative-stratification==0.1.9
+krippendorff==0.9.0

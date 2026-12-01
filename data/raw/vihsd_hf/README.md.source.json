@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/vihsd_hf/README.md",
+  "source_path": "README.md",
+  "url": "https://huggingface.co/datasets/uitnlp/vihsd/resolve/88e81b36ca376867640dad9df295e0f7d499ab80/README.md",
+  "revision": "88e81b36ca376867640dad9df295e0f7d499ab80",
+  "status": "downloaded",
+  "bytes": 1356,
+  "sha256": "b3808dde96480ad33c4aab51c00c3cbe7e6cddd91f06824fbb06624c80cd465c",
+  "downloaded_at_utc": "2026-12-01T02:27:48.384409+00:00"
+}

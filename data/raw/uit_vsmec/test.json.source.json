@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/uit_vsmec/test.json",
+  "source_path": "test.json",
+  "url": "https://huggingface.co/datasets/tridm/UIT-VSMEC/resolve/6feda28cba29ea564c76a75b2c77f9af1fbc56e6/test.json",
+  "revision": "6feda28cba29ea564c76a75b2c77f9af1fbc56e6",
+  "status": "downloaded",
+  "bytes": 96404,
+  "sha256": "8af49fc8f9404fdf85d7b9164f86e3c7a34af149da7707067a9464a152646f79",
+  "downloaded_at_utc": "2026-12-01T02:27:46.810445+00:00"
+}

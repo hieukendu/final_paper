@@ -1,0 +1,6 @@
+{
+  "status": "template_not_measured",
+  "gpu": null,
+  "measurement": "Fill with warmup, timed optimizer steps, actual sampler step counts, evaluation overhead and peak VRAM; train/dev only",
+  "full_run_hours": {"phobert": null, "xlmr": null, "qlora7b": null}
+}

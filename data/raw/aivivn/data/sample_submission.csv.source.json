@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/aivivn/data/sample_submission.csv",
+  "source_path": "data/sample_submission.csv",
+  "url": "https://raw.githubusercontent.com/VietHoang1512/aivivn-sentiment-classification/20dfcc413374e79c09e6d7de9e2728945b18bea0/data/sample_submission.csv",
+  "revision": "20dfcc413374e79c09e6d7de9e2728945b18bea0",
+  "status": "downloaded",
+  "bytes": 164725,
+  "sha256": "b3d7f7d1b87d3f7a137333ee0d36ffb39593e3fd2886c31a4e7657e9ba5412e0",
+  "downloaded_at_utc": "2026-12-01T02:27:55.892511+00:00"
+}

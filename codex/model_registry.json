@@ -1,0 +1,30 @@
+[
+  {
+    "model_id": "vinai/phobert-base",
+    "revision": "01daacda68afe13d83023d16ec647239e344a1e6",
+    "license": "mit",
+    "weights_downloaded": false,
+    "url": "https://huggingface.co/vinai/phobert-base"
+  },
+  {
+    "model_id": "FacebookAI/xlm-roberta-large",
+    "revision": "c23d21b0620b635a76227c604d44e43a9f0ee389",
+    "license": "mit",
+    "weights_downloaded": false,
+    "url": "https://huggingface.co/FacebookAI/xlm-roberta-large"
+  },
+  {
+    "model_id": "sail/Sailor-7B-Chat",
+    "revision": "19066fae0a8a3ba029c190d8e3dacccf4d1234b8",
+    "license": "apache-2.0",
+    "weights_downloaded": false,
+    "url": "https://huggingface.co/sail/Sailor-7B-Chat"
+  },
+  {
+    "model_id": "Viet-Mistral/Vistral-7B-Chat",
+    "revision": "d331b64e61b935cc43c2b3010ae9fb4fde599b45",
+    "license": "afl-3.0",
+    "weights_downloaded": false,
+    "url": "https://huggingface.co/Viet-Mistral/Vistral-7B-Chat"
+  }
+]

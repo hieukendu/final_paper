@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/vilexnorm_hf/ViLexNorm.csv",
+  "source_path": "ViLexNorm.csv",
+  "url": "https://huggingface.co/datasets/visolex/ViLexNorm/resolve/bde58f93bb307f06e7fd127bb9ec2afecc696db8/ViLexNorm.csv",
+  "revision": "bde58f93bb307f06e7fd127bb9ec2afecc696db8",
+  "status": "downloaded",
+  "bytes": 3727811,
+  "sha256": "89a5afce1dac83de0f55291f36052840534910e80100b0ff3cd214583c61ee5b",
+  "downloaded_at_utc": "2026-12-01T02:27:55.676513+00:00"
+}

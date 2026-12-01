@@ -1,0 +1,464 @@
+{
+  "preprocessing_version": "vipragsent-data-v1.0",
+  "canonical_rows": 126059,
+  "datasets": {
+    "aivivn/dev": {
+      "normalized_rows": 1534,
+      "clean_rows": 1501,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {
+          "negative": 654,
+          "positive": 880
+        },
+        "emotion": {}
+      }
+    },
+    "aivivn/official_test_unlabeled": {
+      "normalized_rows": 10981,
+      "clean_rows": 10796,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {},
+        "emotion": {}
+      }
+    },
+    "aivivn/test": {
+      "normalized_rows": 1639,
+      "clean_rows": 1629,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {
+          "positive": 940,
+          "negative": 699
+        },
+        "emotion": {}
+      }
+    },
+    "aivivn/train": {
+      "normalized_rows": 12914,
+      "clean_rows": 12504,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {
+          "positive": 7460,
+          "negative": 5454
+        },
+        "emotion": {}
+      }
+    },
+    "uit_vsfc/dev": {
+      "normalized_rows": 1583,
+      "clean_rows": 1572,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {
+          "negative": 705,
+          "positive": 805,
+          "neutral": 73
+        },
+        "emotion": {}
+      }
+    },
+    "uit_vsfc/test": {
+      "normalized_rows": 3166,
+      "clean_rows": 3160,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {
+          "positive": 1590,
+          "negative": 1409,
+          "neutral": 167
+        },
+        "emotion": {}
+      }
+    },
+    "uit_vsfc/train": {
+      "normalized_rows": 11426,
+      "clean_rows": 11255,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {
+          "positive": 5643,
+          "negative": 5325,
+          "neutral": 458
+        },
+        "emotion": {}
+      }
+    },
+    "uit_vsmec/dev": {
+      "normalized_rows": 686,
+      "clean_rows": 617,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {},
+        "emotion": {
+          "other": 141,
+          "enjoyment": 214,
+          "sadness": 86,
+          "anger": 49,
+          "fear": 31,
+          "disgust": 135,
+          "surprise": 30
+        }
+      }
+    },
+    "uit_vsmec/test": {
+      "normalized_rows": 693,
+      "clean_rows": 691,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {},
+        "emotion": {
+          "sadness": 116,
+          "surprise": 37,
+          "disgust": 132,
+          "fear": 46,
+          "anger": 40,
+          "other": 129,
+          "enjoyment": 193
+        }
+      }
+    },
+    "uit_vsmec/train": {
+      "normalized_rows": 5548,
+      "clean_rows": 688,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {},
+        "emotion": {
+          "other": 1021,
+          "disgust": 1071,
+          "enjoyment": 1558,
+          "anger": 391,
+          "surprise": 242,
+          "sadness": 947,
+          "fear": 318
+        }
+      }
+    },
+    "vigoemotions/dev": {
+      "normalized_rows": 2066,
+      "clean_rows": 1987,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {},
+        "emotion": {}
+      }
+    },
+    "vigoemotions/test": {
+      "normalized_rows": 2067,
+      "clean_rows": 2064,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {},
+        "emotion": {}
+      }
+    },
+    "vigoemotions/train": {
+      "normalized_rows": 16531,
+      "clean_rows": 2281,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {},
+        "emotion": {}
+      }
+    },
+    "vihos/dev": {
+      "normalized_rows": 1106,
+      "clean_rows": 947,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {},
+        "emotion": {}
+      }
+    },
+    "vihos/test": {
+      "normalized_rows": 1106,
+      "clean_rows": 1100,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {},
+        "emotion": {}
+      }
+    },
+    "vihos/train": {
+      "normalized_rows": 8844,
+      "clean_rows": 7177,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {},
+        "emotion": {}
+      }
+    },
+    "vihsd/dev": {
+      "normalized_rows": 2672,
+      "clean_rows": 2466,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {},
+        "emotion": {}
+      }
+    },
+    "vihsd/test": {
+      "normalized_rows": 6680,
+      "clean_rows": 6513,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {},
+        "emotion": {}
+      }
+    },
+    "vihsd/train": {
+      "normalized_rows": 24048,
+      "clean_rows": 19221,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {},
+        "emotion": {}
+      }
+    },
+    "viisa/test": {
+      "normalized_rows": 302,
+      "clean_rows": 297,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {
+          "positive": 42,
+          "negative": 260
+        },
+        "emotion": {}
+      }
+    },
+    "vilexnorm/dev": {
+      "normalized_rows": 1050,
+      "clean_rows": 1050,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {},
+        "emotion": {}
+      }
+    },
+    "vilexnorm/test": {
+      "normalized_rows": 1045,
+      "clean_rows": 1045,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {},
+        "emotion": {}
+      }
+    },
+    "vilexnorm/train": {
+      "normalized_rows": 8372,
+      "clean_rows": 8363,
+      "label_counts": {
+        "implicit": {},
+        "sarcasm": {},
+        "irony": {},
+        "idiom": {},
+        "code_switch": {},
+        "mocking": {},
+        "polarity_intended": {},
+        "emotion": {}
+      }
+    }
+  },
+  "additional_normalized": {
+    "viisa_hf_unverified/train": 6368,
+    "viisa_hf_unverified/dev": 1366,
+    "viisa_hf_unverified/test": 1364,
+    "aivivn_hf_unverified/train": 14877,
+    "aivivn_hf_unverified/test": 10094,
+    "visolex_resources/train": 8369,
+    "visolex_resources/dev": 1050,
+    "visolex_resources/test": 1042,
+    "visolex_resources/unlabeled": 121087
+  },
+  "candidate_selection": {
+    "eligible_clusters": 15203,
+    "selected": 12622,
+    "calibration": 300,
+    "reserve": 2281,
+    "blocked": {
+      "overlaps_any_official_or_internal_holdout": 2349
+    },
+    "source_distribution": {
+      "vigoemotions": 8983,
+      "uit_vsmec": 3639
+    }
+  },
+  "exclusion_counts": {
+    "aivivn:dev_cluster_intersects_test": 30,
+    "aivivn:duplicate_within_dataset_split": 246,
+    "aivivn:conflicting_source_labels_quarantined": 23,
+    "aivivn:invalid_or_empty_text": 3,
+    "aivivn:cluster_intersects_holdout": 335,
+    "aivivn:reserved_for_main_or_calibration_annotation": 1,
+    "uit_vsfc:dev_cluster_intersects_test": 7,
+    "uit_vsfc:duplicate_within_dataset_split": 84,
+    "uit_vsfc:conflicting_source_labels_quarantined": 9,
+    "uit_vsfc:cluster_intersects_holdout": 83,
+    "uit_vsfc:reserved_for_main_or_calibration_annotation": 5,
+    "uit_vsmec:dev_cluster_intersects_test": 69,
+    "uit_vsmec:duplicate_within_dataset_split": 7,
+    "uit_vsmec:reserved_for_main_or_calibration_annotation": 3729,
+    "uit_vsmec:cluster_intersects_holdout": 1116,
+    "uit_vsmec:conflicting_source_labels_quarantined": 10,
+    "vigoemotions:dev_cluster_intersects_test": 76,
+    "vigoemotions:conflicting_source_labels_quarantined": 11,
+    "vigoemotions:duplicate_within_dataset_split": 13,
+    "vigoemotions:reserved_for_main_or_calibration_annotation": 13007,
+    "vigoemotions:cluster_intersects_holdout": 1223,
+    "vigoemotions:invalid_or_empty_text": 2,
+    "vihos:dev_cluster_intersects_test": 158,
+    "vihos:invalid_or_empty_text": 10,
+    "vihos:duplicate_within_dataset_split": 23,
+    "vihos:conflicting_source_labels_quarantined": 1,
+    "vihos:cluster_intersects_holdout": 1627,
+    "vihos:reserved_for_main_or_calibration_annotation": 13,
+    "vihsd:dev_cluster_intersects_test": 185,
+    "vihsd:duplicate_within_dataset_split": 1495,
+    "vihsd:invalid_or_empty_text": 32,
+    "vihsd:cluster_intersects_holdout": 3440,
+    "vihsd:reserved_for_main_or_calibration_annotation": 46,
+    "vihsd:conflicting_source_labels_quarantined": 2,
+    "viisa:conflicting_source_labels_quarantined": 5,
+    "vilexnorm:duplicate_within_dataset_split": 6,
+    "vilexnorm:cluster_intersects_holdout": 3
+  },
+  "duplicate_edges": 23350,
+  "cleaning_flags": {
+    "phone_masked": 111,
+    "handle_masked": 978,
+    "url_masked": 32,
+    "control_removed": 1,
+    "empty_or_contact_only": 46,
+    "address_masked": 1,
+    "invalid_unicode": 1,
+    "email_masked": 1
+  },
+  "near_duplicate_policy": {
+    "method": "lexical template grouping + MinHash 64 permutations char5 threshold .70 candidate retrieval, RapidFuzz >=.97; grouping does not imply same gold",
+    "exhaustive": false,
+    "short_comments": "exact_only_below_40_chars",
+    "thread_author_metadata": "not_available_not_fabricated"
+  },
+  "gold_pragmatic_labels_created": 0,
+  "human_privacy_review_pending": true,
+  "paper_target_splits": {
+    "train": 8412,
+    "dev": 2104,
+    "test": 2106
+  },
+  "actual_main_splits": "not_created_until_annotation"
+}

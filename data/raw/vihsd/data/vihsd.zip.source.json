@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/vihsd/data/vihsd.zip",
+  "source_path": "data/vihsd.zip",
+  "url": "https://raw.githubusercontent.com/sonlam1102/vihsd/826ef5efdda8f397e8b76b1ac26e05edda20ded6/data/vihsd.zip",
+  "revision": "826ef5efdda8f397e8b76b1ac26e05edda20ded6",
+  "status": "downloaded",
+  "bytes": 918842,
+  "sha256": "1d823c4c86a8aede83555c64da4e1be24146967aac6b30cdaf8603d4910f328d",
+  "downloaded_at_utc": "2026-12-01T02:27:59.160263+00:00"
+}

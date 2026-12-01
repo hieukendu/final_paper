@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ViPragSent canonical and candidate JSONL record v1",
+  "description": "Applies to 8 canonical corpora and main/calibration/reserve candidates, not resource-only or unverified mirror records. One record per JSONL line.",
+  "type": "object",
+  "required": ["example_id", "text", "text_sha256", "dataset", "split", "labels", "label_mask", "duplicate_cluster_id", "group_id", "preprocessing_version"],
+  "properties": {
+    "example_id": {"type": "string", "minLength": 1},
+    "text": {"type": "string"},
+    "text_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "text_phobert_segmented": {"type": "string"},
+    "dataset": {"type": "string"},
+    "split": {"enum": ["train", "dev", "test", "official_test_unlabeled", "unassigned_until_human_gold_freeze"]},
+    "labels": {
+      "type": "object", "required": ["implicit", "sarcasm", "irony", "idiom", "code_switch", "mocking", "polarity_intended", "emotion"],
+      "properties": {
+        "implicit": {"enum": [0, 1, null]}, "sarcasm": {"enum": [0, 1, null]},
+        "irony": {"enum": [0, 1, null]}, "idiom": {"enum": [0, 1, null]},
+        "code_switch": {"enum": [0, 1, null]}, "mocking": {"enum": [0, 1, null]},
+        "polarity_intended": {"enum": ["negative", "neutral", "positive", null]},
+        "emotion": {"enum": ["enjoyment", "sadness", "anger", "fear", "disgust", "surprise", "other", null]}
+      }, "additionalProperties": false
+    },
+    "label_mask": {"type": "object", "required": ["implicit", "sarcasm", "irony", "idiom", "code_switch", "mocking", "polarity_intended", "emotion"], "additionalProperties": {"type": "boolean"}},
+    "duplicate_cluster_id": {"type": "string"}, "group_id": {"type": "string"},
+    "preprocessing_version": {"const": "vipragsent-data-v1.0"}
+  }
+}

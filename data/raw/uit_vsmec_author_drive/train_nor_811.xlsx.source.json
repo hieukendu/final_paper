@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/uit_vsmec_author_drive/train_nor_811.xlsx",
+  "source_path": "train_nor_811.xlsx",
+  "url": "https://drive.google.com/drive/folders/1HooABJyrddVGzll7fgkJ6VzkG_XuWfRu",
+  "revision": "download_snapshot_2026-12-01",
+  "status": "downloaded",
+  "sha256": "007cc58aa8cf4c38f2327be9a0c7711f4557d3978e5c88b819cf3b60eb21e0e5",
+  "bytes": 259335,
+  "downloaded_at_utc": "2026-12-01T03:10:49.390850+00:00"
+}

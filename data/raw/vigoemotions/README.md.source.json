@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/vigoemotions/README.md",
+  "source_path": "README.md",
+  "url": "https://huggingface.co/datasets/uitnlp/vigoemotions/resolve/30f14fcef576a641929a3ec0cbc8194caa4f8d3d/README.md",
+  "revision": "30f14fcef576a641929a3ec0cbc8194caa4f8d3d",
+  "status": "downloaded",
+  "bytes": 3798,
+  "sha256": "45a9a7d448d1e936429bbc4ec60e9e3f4839b31efeae3daf2464f1308909d953",
+  "downloaded_at_utc": "2026-12-01T02:27:47.043439+00:00"
+}

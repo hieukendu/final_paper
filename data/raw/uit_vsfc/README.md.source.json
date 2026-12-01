@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/uit_vsfc/README.md",
+  "source_path": "README.md",
+  "url": "https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback/resolve/7b56c6cb1c9c8523249f407044c838660df3811a/README.md",
+  "revision": "7b56c6cb1c9c8523249f407044c838660df3811a",
+  "status": "downloaded",
+  "bytes": 4792,
+  "sha256": "9b388860c632259c679b31f476fba1ddd33a1a836f9c8d53ad040ac419d8f693",
+  "downloaded_at_utc": "2026-12-01T02:27:45.022878+00:00"
+}

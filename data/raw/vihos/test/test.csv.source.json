@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/vihos/test/test.csv",
+  "source_path": "test/test.csv",
+  "url": "https://huggingface.co/datasets/phusroyal/ViHOS/resolve/d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b/test/test.csv",
+  "revision": "d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b",
+  "status": "downloaded",
+  "bytes": 121774,
+  "sha256": "0c8d09f1e9d649ac206619a717610e805001c4e74d13325f16b931ddd43c3cd8",
+  "downloaded_at_utc": "2026-12-01T02:27:50.066471+00:00"
+}

@@ -1,0 +1,38 @@
+{
+  "uit_vsmec_author_vs_tridm_all_rows": {
+    "train": {
+      "author_rows": 5548,
+      "mirror_rows": 5548,
+      "text_mismatches": 0,
+      "emotion_mismatches": 0
+    },
+    "dev": {
+      "author_rows": 686,
+      "mirror_rows": 686,
+      "text_mismatches": 0,
+      "emotion_mismatches": 0
+    },
+    "test": {
+      "author_rows": 693,
+      "mirror_rows": 693,
+      "text_mismatches": 0,
+      "emotion_mismatches": 0
+    }
+  },
+  "uit_vsmec_secondary": {
+    "raw_rows": 6927,
+    "unique_texts": 6921,
+    "text_intersection_with_canonical": 6921,
+    "mirror_only_unique_texts": 0,
+    "canonical_only_unique_texts": 0,
+    "text_match_does_not_verify_label_mapping": true
+  },
+  "vilexnorm_secondary": {
+    "raw_rows": 10463,
+    "unique_texts": 10458,
+    "text_intersection_with_canonical": 7311,
+    "mirror_only_unique_texts": 3147,
+    "canonical_only_unique_texts": 3151,
+    "text_match_does_not_verify_label_mapping": true
+  }
+}

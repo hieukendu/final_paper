@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/visolex_resources/raw_data/ViLexNorm/dictionary/sorted_dict.json",
+  "source_path": "raw_data/ViLexNorm/dictionary/sorted_dict.json",
+  "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/dictionary/sorted_dict.json",
+  "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+  "status": "downloaded",
+  "bytes": 92121,
+  "sha256": "254791ec97669e916929a19ffe4466e94332486fc58601d3934d13660ff9b49b",
+  "downloaded_at_utc": "2026-12-01T02:28:04.571350+00:00"
+}

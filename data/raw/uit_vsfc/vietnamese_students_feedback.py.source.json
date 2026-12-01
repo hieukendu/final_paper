@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/uit_vsfc/vietnamese_students_feedback.py",
+  "source_path": "vietnamese_students_feedback.py",
+  "url": "https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback/resolve/7b56c6cb1c9c8523249f407044c838660df3811a/vietnamese_students_feedback.py",
+  "revision": "7b56c6cb1c9c8523249f407044c838660df3811a",
+  "status": "downloaded",
+  "bytes": 4975,
+  "sha256": "d00fb791e188b426d42df7abc16cffd18ebd36ad235b2bb3affbda16be0ae76b",
+  "downloaded_at_utc": "2026-12-01T02:27:45.014873+00:00"
+}

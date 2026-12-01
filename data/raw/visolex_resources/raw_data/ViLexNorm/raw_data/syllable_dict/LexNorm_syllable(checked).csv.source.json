@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/visolex_resources/raw_data/ViLexNorm/raw_data/syllable_dict/LexNorm_syllable(checked).csv",
+  "source_path": "raw_data/ViLexNorm/raw_data/syllable_dict/LexNorm_syllable(checked).csv",
+  "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/raw_data/syllable_dict/LexNorm_syllable%28checked%29.csv",
+  "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+  "status": "downloaded",
+  "bytes": 2405612,
+  "sha256": "5fbdeda2213c30d2f2dd07a52cdc16a6567bc84492e228afd3af1e64f3b5cc8e",
+  "downloaded_at_utc": "2026-12-01T02:28:05.975686+00:00"
+}

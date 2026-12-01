@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "fixture_only": true,
+  "not_human_annotation_or_model_results": true,
+  "tests": [
+    "cue_preservation",
+    "PII_patterns",
+    "immutable_text_rejection",
+    "same_A_B_rejection",
+    "actual_12622_fixture_freeze_8412_2104_2106",
+    "pre_adjudication_metrics",
+    "train_only_rationale_sample_421",
+    "budget_full_core_reject"
+  ],
+  "temporary_fixture_files_retained": false
+}

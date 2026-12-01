@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/vihos/train_span_extraction/dev.csv",
+  "source_path": "train_span_extraction/dev.csv",
+  "url": "https://huggingface.co/datasets/phusroyal/ViHOS/resolve/d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b/train_span_extraction/dev.csv",
+  "revision": "d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b",
+  "status": "downloaded",
+  "bytes": 127675,
+  "sha256": "cbc682a6fd6750de2fc79e211b07a4be63ac355110a35bd2f1a8922239534712",
+  "downloaded_at_utc": "2026-12-01T02:27:52.457022+00:00"
+}

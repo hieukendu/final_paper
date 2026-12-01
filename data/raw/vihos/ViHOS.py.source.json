@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/vihos/ViHOS.py",
+  "source_path": "ViHOS.py",
+  "url": "https://huggingface.co/datasets/phusroyal/ViHOS/resolve/d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b/ViHOS.py",
+  "revision": "d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b",
+  "status": "downloaded",
+  "bytes": 2607,
+  "sha256": "8748242d79bae6c4f916e2c033c9624d0228794e1f5ea2a999ed65ced86a5358",
+  "downloaded_at_utc": "2026-12-01T02:27:50.513985+00:00"
+}

@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/visolex_resources/raw_data/ViLexNorm/Token_data/Syllable/dev_syllable.json",
+  "source_path": "raw_data/ViLexNorm/Token_data/Syllable/dev_syllable.json",
+  "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/Token_data/Syllable/dev_syllable.json",
+  "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+  "status": "downloaded",
+  "bytes": 275930,
+  "sha256": "400a6362b8fe2aa14146f3506e6ac6a566cab4930b28d3e671dd7666dd1e0b7b",
+  "downloaded_at_utc": "2026-12-01T02:28:02.916152+00:00"
+}

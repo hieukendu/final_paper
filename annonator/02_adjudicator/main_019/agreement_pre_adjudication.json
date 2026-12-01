@@ -1,0 +1,126 @@
+{
+  "implicit": {
+    "paired_n": 499,
+    "alpha_nominal_pre_adjudication": 0.6188409382238513,
+    "cohen_kappa_pre_adjudication": 0.6199656536996938,
+    "agreement": 0.8977955911823647,
+    "A_counts": {
+      "0": 431,
+      "1": 68
+    },
+    "B_counts": {
+      "0": 409,
+      "1": 91
+    }
+  },
+  "sarcasm": {
+    "paired_n": 499,
+    "alpha_nominal_pre_adjudication": 0.6639703404111897,
+    "cohen_kappa_pre_adjudication": 0.6636710851494046,
+    "agreement": 0.9939879759519038,
+    "A_counts": {
+      "0": 495,
+      "1": 4
+    },
+    "B_counts": {
+      "0": 495,
+      "1": 5
+    }
+  },
+  "irony": {
+    "paired_n": 499,
+    "alpha_nominal_pre_adjudication": 0.7440965092402465,
+    "cohen_kappa_pre_adjudication": 0.7438836612489307,
+    "agreement": 0.9879759519038076,
+    "A_counts": {
+      "0": 488,
+      "1": 11
+    },
+    "B_counts": {
+      "0": 487,
+      "1": 13
+    }
+  },
+  "idiom": {
+    "paired_n": 499,
+    "alpha_nominal_pre_adjudication": 0.7300590242053393,
+    "cohen_kappa_pre_adjudication": 0.7301827619768574,
+    "agreement": 0.969939879759519,
+    "A_counts": {
+      "0": 474,
+      "1": 25
+    },
+    "B_counts": {
+      "0": 466,
+      "1": 34
+    }
+  },
+  "code_switch": {
+    "paired_n": 499,
+    "alpha_nominal_pre_adjudication": 0.825026325026325,
+    "cohen_kappa_pre_adjudication": 0.8252189141856392,
+    "agreement": 0.9759519038076152,
+    "A_counts": {
+      "0": 468,
+      "1": 31
+    },
+    "B_counts": {
+      "0": 457,
+      "1": 43
+    }
+  },
+  "mocking": {
+    "paired_n": 499,
+    "alpha_nominal_pre_adjudication": 0.6665551839464883,
+    "cohen_kappa_pre_adjudication": 0.6674072428349256,
+    "agreement": 0.9519038076152304,
+    "A_counts": {
+      "0": 468,
+      "1": 31
+    },
+    "B_counts": {
+      "0": 453,
+      "1": 47
+    }
+  },
+  "polarity_intended": {
+    "paired_n": 499,
+    "alpha_nominal_pre_adjudication": 0.8681532513003942,
+    "cohen_kappa_pre_adjudication": 0.8681024066055785,
+    "agreement": 0.9158316633266533,
+    "A_counts": {
+      "positive": 160,
+      "negative": 224,
+      "neutral": 115
+    },
+    "B_counts": {
+      "positive": 170,
+      "negative": 230,
+      "neutral": 100
+    }
+  },
+  "emotion": {
+    "paired_n": 499,
+    "alpha_nominal_pre_adjudication": 0.8522683725659512,
+    "cohen_kappa_pre_adjudication": 0.8521285074901391,
+    "agreement": 0.8837675350701403,
+    "A_counts": {
+      "enjoyment": 159,
+      "anger": 57,
+      "surprise": 14,
+      "sadness": 87,
+      "other": 125,
+      "disgust": 34,
+      "fear": 23
+    },
+    "B_counts": {
+      "enjoyment": 156,
+      "anger": 53,
+      "other": 126,
+      "sadness": 90,
+      "fear": 23,
+      "disgust": 37,
+      "surprise": 15
+    }
+  }
+}

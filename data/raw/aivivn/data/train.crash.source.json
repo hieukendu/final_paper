@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/aivivn/data/train.crash",
+  "source_path": "data/train.crash",
+  "url": "https://raw.githubusercontent.com/VietHoang1512/aivivn-sentiment-classification/20dfcc413374e79c09e6d7de9e2728945b18bea0/data/train.crash",
+  "revision": "20dfcc413374e79c09e6d7de9e2728945b18bea0",
+  "status": "downloaded",
+  "bytes": 2258301,
+  "sha256": "3525b48d4722940bcf18670eb6a051092dc111e59e179898107dc03399449ec8",
+  "downloaded_at_utc": "2026-12-01T02:27:57.031854+00:00"
+}

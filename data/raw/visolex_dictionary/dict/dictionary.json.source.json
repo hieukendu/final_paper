@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/visolex_dictionary/dict/dictionary.json",
+  "source_path": "dict/dictionary.json",
+  "url": "https://raw.githubusercontent.com/HaDung2002/visolex/53c62c728eb07610fafdde25df86f0340069ec19/dict/dictionary.json",
+  "revision": "53c62c728eb07610fafdde25df86f0340069ec19",
+  "status": "downloaded",
+  "bytes": 1717044,
+  "sha256": "caa0bca0d4eaaeb02ebf4f7477219a0a487c7f299944da8863732984e33ab690",
+  "downloaded_at_utc": "2026-12-01T02:28:00.339877+00:00"
+}

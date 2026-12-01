@@ -1,0 +1,59 @@
+{
+  "protocol_id": "vipragsent-one-week-v1.0",
+  "decision_date": "2026-12-01",
+  "status": "resolved_design_not_executed",
+  "dataset_target": {"total": 12622, "train": 8412, "dev": 2104, "test": 2106},
+  "data_seed": 20261201,
+  "training_seeds": [17, 29, 43],
+  "max_wall_hours": 168,
+  "maximum_planned_hours": 144,
+  "reserve_hours": 24,
+  "benchmark_setup_allowance_hours": 6,
+  "evaluation_api_allowance_hours": 18,
+  "max_single_gpu_vram_gb": 24,
+  "encoder": {
+    "learning_rate": 0.00002, "max_epochs": 10, "early_stopping_patience": 2,
+    "effective_batch_size": 32, "max_length": 128, "warmup_ratio": 0.06,
+    "weight_decay": 0.01, "gradient_clip_norm": 1.0,
+    "precision": "fp16_default_bf16_only_if_supported_and_applied_to_matched_comparisons"
+  },
+  "qlora": {
+    "quantization": "NF4", "rank": 16, "alpha": 32, "dropout": 0.05,
+    "targets": ["q_proj", "k_proj", "v_proj", "o_proj"], "learning_rate": 0.0001,
+    "max_epochs": 3, "effective_batch_size": 16, "microbatch": 1,
+    "gradient_accumulation": 16, "gradient_checkpointing": true, "max_length": 128
+  },
+  "rationale_decoder": {"layers": 2, "hidden_size": 128, "heads": 4, "dropout": 0.1, "beta": 0.3, "max_new_tokens": 96},
+  "teacher": {
+    "model": "gpt-4o-mini-2024-07-18",
+    "status": "must_confirm_model_access_on_server_before_generation_no_calls_made",
+    "temperature": 0, "top_p": 1, "max_output_tokens": 160,
+    "input": "privacy_approved_frozen_train_text_and_gold_only",
+    "audit_fraction": 0.05,
+    "if_unavailable": "encoder_classification_only_runs_may_start_but_no_rationale_claim_until_teacher_protocol_versioned"
+  },
+  "run_groups": [
+    {"id": "phobert_six_single_task", "family": "phobert", "checkpoints": 18, "tier": "core"},
+    {"id": "phobert_multilabel", "family": "phobert", "checkpoints": 3, "tier": "core"},
+    {"id": "vipragsent_phobert_full", "family": "phobert", "checkpoints": 3, "tier": "core"},
+    {"id": "xlmr_large_multilabel_auxiliary_matched", "family": "xlmr", "checkpoints": 3, "tier": "core"},
+    {"id": "phobert_six_new_ablation_configs", "family": "phobert", "checkpoints": 18, "tier": "core"},
+    {"id": "phobert_low_resource_two_models_two_new_budgets", "family": "phobert", "checkpoints": 12, "tier": "core"},
+    {"id": "sailor_7b_sft", "family": "qlora7b", "checkpoints": 3, "tier": "heavy_matched_group"},
+    {"id": "vistral_7b_sft", "family": "qlora7b", "checkpoints": 3, "tier": "heavy_matched_group"},
+    {"id": "vipragsent_vistral_full", "family": "qlora7b", "checkpoints": 3, "tier": "heavy_matched_group"}
+  ],
+  "budget_policy": "benchmark_on_train_dev_before_any_test; include_all_heavy_group_only_if_total_fits_144h; otherwise_defer_all_three_heavy_recipes_symmetrically",
+  "evaluation": {
+    "bootstrap_resamples": 1000, "primary": "mean_of_six_binary_macro_f1",
+    "threshold_grid": [0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8],
+    "threshold_selection": "per_head_on_dev_only_all_binary_classifiers_same_grid",
+    "ece_bins": 10, "ece_head": "three_class_intended_polarity_top_label",
+    "test_policy": "once_per_frozen_checkpoint_after_selection; no_test_epoch_curves_or_prompt_tuning",
+    "baseline_prompt_demos": 8,
+    "retention_policy": "evaluate_trained_auxiliary_heads_only; omit_target_only_ST_and_six_head_rows; AIVIVN_two_signed_logits_for_all_models",
+    "low_resource_positive_budgets": [64, 256, "all_available_train_positives"],
+    "low_resource_models": ["phobert_multilabel", "vipragsent_phobert_full"],
+    "withheld_positive_masks": ["all_pragmatic_heads", "explanation_loss", "teacher_hard_labels", "derived_pragmatic_supervision"]
+  }
+}

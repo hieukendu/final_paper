@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/uit_vsmec_crosscheck/README.md",
+  "source_path": "README.md",
+  "url": "https://huggingface.co/datasets/visolex/UIT-VSMEC/resolve/57e72593e9e89c66721008fb2f74c2ec4edfb7a1/README.md",
+  "revision": "57e72593e9e89c66721008fb2f74c2ec4edfb7a1",
+  "status": "downloaded",
+  "bytes": 2701,
+  "sha256": "b9eaaa9b5b70fe271f738e45d425883969da963351d984500401f293fa27dce9",
+  "downloaded_at_utc": "2026-12-01T02:27:46.798443+00:00"
+}

@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/vihos/train_sequence_labeling/word/dev_BIO_Word.csv",
+  "source_path": "train_sequence_labeling/word/dev_BIO_Word.csv",
+  "url": "https://huggingface.co/datasets/phusroyal/ViHOS/resolve/d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b/train_sequence_labeling/word/dev_BIO_Word.csv",
+  "revision": "d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b",
+  "status": "downloaded",
+  "bytes": 314759,
+  "sha256": "e9346bcdf40a834b9647aa2f14cdb44cca4c18e01973df7398b1f0250a7fc060",
+  "downloaded_at_utc": "2026-12-01T02:27:52.293343+00:00"
+}

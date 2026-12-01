@@ -1,0 +1,64 @@
+{
+  "status": "PASS_MACHINE_PREPARATION",
+  "failures": [],
+  "checks": {
+    "raw_file_hashes": {
+      "files_checked": 94,
+      "mismatches": []
+    },
+    "canonical_integrity": {
+      "rows": 126059,
+      "unique_ids": 126059,
+      "errors": []
+    },
+    "cross_source_leakage": {
+      "aux_train_vs_protected": {
+        "group_id": 0,
+        "exact_recomputed": 0,
+        "template_recomputed": 0
+      },
+      "candidate_vs_protected": {
+        "group_id": 0,
+        "exact_recomputed": 0,
+        "template_recomputed": 0
+      },
+      "calibration_vs_protected": {
+        "group_id": 0,
+        "exact_recomputed": 0,
+        "template_recomputed": 0
+      },
+      "aux_train_vs_candidates_calibration": {
+        "group_id": 0,
+        "exact_recomputed": 0,
+        "template_recomputed": 0
+      },
+      "dev_vs_test": {
+        "group_id": 0,
+        "exact_recomputed": 0,
+        "template_recomputed": 0
+      }
+    },
+    "independent_near_audit": {
+      "pairs": 0,
+      "train_and_candidates": 74411,
+      "protected_records": 38376,
+      "threshold": 0.97,
+      "min_length": 40,
+      "retrieval": "MinHash64 char5 seed different from preparation",
+      "exhaustive": false
+    },
+    "annotation_packets": {
+      "files": 54,
+      "main_A": 12622,
+      "main_B": 12622,
+      "calibration": 300,
+      "errors": []
+    },
+    "main_gold_status": {
+      "human_labels_available": false,
+      "main_training_ready": false,
+      "expected_next_step": "human_privacy_review_then_independent_annotation"
+    }
+  },
+  "limitation": "No thread/author metadata; semantic/context leakage cannot be proven absent. Near retrieval is approximate. Raw contains original sensitive text; human privacy review remains a required task."
+}

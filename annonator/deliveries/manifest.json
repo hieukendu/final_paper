@@ -1,0 +1,18 @@
+[
+  {
+    "path": "annonator/deliveries/annotator_A_v1.zip",
+    "sha256": "7b09fc3557677510326cab73b48fafcca5f687100e4911c1938cdd7e4156ab2e",
+    "bytes": 1287776,
+    "privacy_review_state": "pending",
+    "label_task_files": 27,
+    "coordinator_key_included": false
+  },
+  {
+    "path": "annonator/deliveries/annotator_B_v1.zip",
+    "sha256": "593975b624bbcbce8978fd1c3e6aa2fdbc4c609b7ccf090940a1d181813e89e9",
+    "bytes": 1287523,
+    "privacy_review_state": "pending",
+    "label_task_files": 27,
+    "coordinator_key_included": false
+  }
+]

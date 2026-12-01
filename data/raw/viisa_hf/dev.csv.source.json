@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/viisa_hf/dev.csv",
+  "source_path": "dev.csv",
+  "url": "https://huggingface.co/datasets/HiAmNear/ViISA/resolve/5370997599f21afa8dba06080b535e657b76b840/dev.csv",
+  "revision": "5370997599f21afa8dba06080b535e657b76b840",
+  "status": "downloaded",
+  "bytes": 316069,
+  "sha256": "0f4578828b61311c10e06ba9a39c132c46ee8f50f51f226e6a7d9368b709835d",
+  "downloaded_at_utc": "2026-12-01T02:27:54.828415+00:00"
+}

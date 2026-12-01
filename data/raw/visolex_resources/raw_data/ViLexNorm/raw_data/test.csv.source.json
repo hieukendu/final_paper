@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/visolex_resources/raw_data/ViLexNorm/raw_data/test.csv",
+  "source_path": "raw_data/ViLexNorm/raw_data/test.csv",
+  "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/raw_data/test.csv",
+  "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+  "status": "downloaded",
+  "bytes": 149943,
+  "sha256": "a631e9a346e9de6144d87e6388b3a037830b63adf176d2ade187381f07df85bb",
+  "downloaded_at_utc": "2026-12-01T02:28:05.558112+00:00"
+}

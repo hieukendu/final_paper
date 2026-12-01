@@ -1,0 +1,11 @@
+krippendorff-0.9.0.dist-info/INSTALLER,sha256=zuuue4knoyJ-UwPPXg8fezS7VCrXJQrAP7zeNuwvFQg,4
+krippendorff-0.9.0.dist-info/METADATA,sha256=HaTCzf-vW7DjhKJ11L0WegHiT5HDn5Kq-AONijlXlUA,3052
+krippendorff-0.9.0.dist-info/RECORD,,
+krippendorff-0.9.0.dist-info/REQUESTED,sha256=47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU,0
+krippendorff-0.9.0.dist-info/WHEEL,sha256=cmC5s21ojypbVslldL7IJq3hjZH-tINy4rziKePFsG0,81
+krippendorff-0.9.0.dist-info/licenses/LICENSE.txt,sha256=z03WRSymCC19vqAJ3EY2u-4nxMxQLEuXTLEhv4HCsgk,35168
+krippendorff/__init__.py,sha256=6wOW_pqHUKCOAN1zkSuOAgbxHlGzZfcHkZF0GazHJzM,303
+krippendorff/__pycache__/__init__.cpython-312.pyc,,
+krippendorff/__pycache__/krippendorff.cpython-312.pyc,,
+krippendorff/krippendorff.py,sha256=SkhurGGrjcqKAGekF659QIbTcDuNK2RY8aau2cT9hv8,16431
+krippendorff/py.typed,sha256=47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU,0

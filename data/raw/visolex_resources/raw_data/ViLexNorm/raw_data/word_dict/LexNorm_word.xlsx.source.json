@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/visolex_resources/raw_data/ViLexNorm/raw_data/word_dict/LexNorm_word.xlsx",
+  "source_path": "raw_data/ViLexNorm/raw_data/word_dict/LexNorm_word.xlsx",
+  "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/raw_data/word_dict/LexNorm_word.xlsx",
+  "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+  "status": "downloaded",
+  "bytes": 2960323,
+  "sha256": "739af44a61e4e9d2a1ad81868522a9f1c2f1b18dad4b6f14f4da59b659f745c6",
+  "downloaded_at_utc": "2026-12-01T02:28:07.574052+00:00"
+}

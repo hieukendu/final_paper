@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/vihos/README.md",
+  "source_path": "README.md",
+  "url": "https://huggingface.co/datasets/phusroyal/ViHOS/resolve/d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b/README.md",
+  "revision": "d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b",
+  "status": "downloaded",
+  "bytes": 8356,
+  "sha256": "75c4ee68503279368c67d37b7c90a2250ddd3c68ccaf5d60330b7bea8372a77a",
+  "downloaded_at_utc": "2026-12-01T02:27:50.034144+00:00"
+}

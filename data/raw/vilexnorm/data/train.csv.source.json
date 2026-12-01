@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/vilexnorm/data/train.csv",
+  "source_path": "data/train.csv",
+  "url": "https://raw.githubusercontent.com/ngxtnhi/ViLexNorm/1070c6b9b00830fad278f48d9797df9ae1c942ac/data/train.csv",
+  "revision": "1070c6b9b00830fad278f48d9797df9ae1c942ac",
+  "status": "downloaded",
+  "bytes": 1164631,
+  "sha256": "616757088b9103d6f39ea2f790e9469bde5c39f13cfcf0f676aaf840916fc8b1",
+  "downloaded_at_utc": "2026-12-01T02:27:59.531225+00:00"
+}

@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/aivivn/data/preprocess.py",
+  "source_path": "data/preprocess.py",
+  "url": "https://raw.githubusercontent.com/VietHoang1512/aivivn-sentiment-classification/20dfcc413374e79c09e6d7de9e2728945b18bea0/data/preprocess.py",
+  "revision": "20dfcc413374e79c09e6d7de9e2728945b18bea0",
+  "status": "downloaded",
+  "bytes": 990,
+  "sha256": "1aabd11dc089c424fab58a42092dfb12fa3ad24f1c9f245a1dd6225b70673f2b",
+  "downloaded_at_utc": "2026-12-01T02:27:55.370511+00:00"
+}

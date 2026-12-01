@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/uit_vsmec/README.md",
+  "source_path": "README.md",
+  "url": "https://huggingface.co/datasets/tridm/UIT-VSMEC/resolve/6feda28cba29ea564c76a75b2c77f9af1fbc56e6/README.md",
+  "revision": "6feda28cba29ea564c76a75b2c77f9af1fbc56e6",
+  "status": "downloaded",
+  "bytes": 1165,
+  "sha256": "5fa8fcd47d6e210c981037a1c40a9baa18c8d2734bc5699cd4ba893ce25cafc9",
+  "downloaded_at_utc": "2026-12-01T02:27:45.042873+00:00"
+}

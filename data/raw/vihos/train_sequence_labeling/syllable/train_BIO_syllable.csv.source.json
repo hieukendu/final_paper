@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/vihos/train_sequence_labeling/syllable/train_BIO_syllable.csv",
+  "source_path": "train_sequence_labeling/syllable/train_BIO_syllable.csv",
+  "url": "https://huggingface.co/datasets/phusroyal/ViHOS/resolve/d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b/train_sequence_labeling/syllable/train_BIO_syllable.csv",
+  "revision": "d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b",
+  "status": "downloaded",
+  "bytes": 2803673,
+  "sha256": "036ef6afa5efbe1dc0a0826e4c41e512c421761fb763e1915d361d0d012332ba",
+  "downloaded_at_utc": "2026-12-01T02:27:52.504052+00:00"
+}

@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/uit_vsmec_crosscheck/VSMEC.csv",
+  "source_path": "VSMEC.csv",
+  "url": "https://huggingface.co/datasets/visolex/UIT-VSMEC/resolve/57e72593e9e89c66721008fb2f74c2ec4edfb7a1/VSMEC.csv",
+  "revision": "57e72593e9e89c66721008fb2f74c2ec4edfb7a1",
+  "status": "downloaded",
+  "bytes": 686761,
+  "sha256": "4c4e185bbce0d18103ef13bd0fe355cf9590ab9720d131988d54b0a6c5e6a927",
+  "downloaded_at_utc": "2026-12-01T02:27:47.291440+00:00"
+}

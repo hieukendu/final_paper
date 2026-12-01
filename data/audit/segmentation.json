@@ -1,0 +1,7 @@
+{
+  "unique_texts_cached": 225771,
+  "files": 58,
+  "runtime_manifest": "data/resources/vncorenlp/manifest.json",
+  "original_text_preserved": true,
+  "segmented_field": "text_phobert_segmented"
+}

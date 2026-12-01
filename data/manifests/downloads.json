@@ -1,0 +1,1355 @@
+{
+  "created_at_utc": "2026-12-01T03:10:49.396848+00:00",
+  "credential_values_logged": false,
+  "sources": [
+    {
+      "name": "uit_vsfc",
+      "provider": "huggingface",
+      "repo": "uitnlp/vietnamese_students_feedback",
+      "requested_revision": "main",
+      "revision": "7b56c6cb1c9c8523249f407044c838660df3811a",
+      "role": "canonical_metadata",
+      "gated": false,
+      "card_data": {
+        "annotations_creators": [
+          "no-annotation"
+        ],
+        "language_creators": [
+          "found"
+        ],
+        "language": [
+          "vi"
+        ],
+        "license": [
+          "unknown"
+        ],
+        "multilinguality": [
+          "monolingual"
+        ],
+        "pretty_name": "Vietnamese Students’ Feedback Corpus",
+        "size_categories": [
+          "10K<n<100K"
+        ],
+        "source_datasets": [
+          "original"
+        ],
+        "task_categories": [
+          "text-classification"
+        ],
+        "task_ids": [
+          "sentiment-classification",
+          "topic-classification"
+        ]
+      },
+      "url": "https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback",
+      "files": [
+        {
+          "path": "data/raw/uit_vsfc/README.md",
+          "source_path": "README.md",
+          "url": "https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback/resolve/7b56c6cb1c9c8523249f407044c838660df3811a/README.md",
+          "revision": "7b56c6cb1c9c8523249f407044c838660df3811a",
+          "status": "downloaded",
+          "bytes": 4792,
+          "sha256": "9b388860c632259c679b31f476fba1ddd33a1a836f9c8d53ad040ac419d8f693",
+          "downloaded_at_utc": "2026-12-01T02:27:45.022878+00:00"
+        },
+        {
+          "path": "data/raw/uit_vsfc/vietnamese_students_feedback.py",
+          "source_path": "vietnamese_students_feedback.py",
+          "url": "https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback/resolve/7b56c6cb1c9c8523249f407044c838660df3811a/vietnamese_students_feedback.py",
+          "revision": "7b56c6cb1c9c8523249f407044c838660df3811a",
+          "status": "downloaded",
+          "bytes": 4975,
+          "sha256": "d00fb791e188b426d42df7abc16cffd18ebd36ad235b2bb3affbda16be0ae76b",
+          "downloaded_at_utc": "2026-12-01T02:27:45.014873+00:00"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "name": "uit_vsfc_parquet",
+      "provider": "huggingface",
+      "repo": "uitnlp/vietnamese_students_feedback",
+      "requested_revision": "refs/convert/parquet",
+      "revision": "2d76906157232f87e9883fa37ebfc91ffdee1f83",
+      "role": "canonical_data_conversion",
+      "gated": false,
+      "card_data": {},
+      "url": "https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback",
+      "files": [
+        {
+          "path": "data/raw/uit_vsfc_parquet/default/test/0000.parquet",
+          "source_path": "default/test/0000.parquet",
+          "url": "https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback/resolve/2d76906157232f87e9883fa37ebfc91ffdee1f83/default/test/0000.parquet",
+          "revision": "2d76906157232f87e9883fa37ebfc91ffdee1f83",
+          "status": "downloaded",
+          "bytes": 133749,
+          "sha256": "74a223204066690a2d6b6c3dac85178e8acc43b0a7f2b11e25e52d5837911e78",
+          "downloaded_at_utc": "2026-12-01T02:27:45.199222+00:00"
+        },
+        {
+          "path": "data/raw/uit_vsfc_parquet/default/train/0000.parquet",
+          "source_path": "default/train/0000.parquet",
+          "url": "https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback/resolve/2d76906157232f87e9883fa37ebfc91ffdee1f83/default/train/0000.parquet",
+          "revision": "2d76906157232f87e9883fa37ebfc91ffdee1f83",
+          "status": "downloaded",
+          "bytes": 474785,
+          "sha256": "7545fbab6bcebf2ee8bc529d455edb6ce626f71354c24e0422e9f2832806311a",
+          "downloaded_at_utc": "2026-12-01T02:27:45.346225+00:00"
+        },
+        {
+          "path": "data/raw/uit_vsfc_parquet/default/validation/0000.parquet",
+          "source_path": "default/validation/0000.parquet",
+          "url": "https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback/resolve/2d76906157232f87e9883fa37ebfc91ffdee1f83/default/validation/0000.parquet",
+          "revision": "2d76906157232f87e9883fa37ebfc91ffdee1f83",
+          "status": "downloaded",
+          "bytes": 63327,
+          "sha256": "68b0a7c97ced26c8c971e0a996719a345e7897870e8d3ea0d319cdce16b90514",
+          "downloaded_at_utc": "2026-12-01T02:27:44.978874+00:00"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "name": "uit_vsmec",
+      "provider": "huggingface",
+      "repo": "tridm/UIT-VSMEC",
+      "requested_revision": "main",
+      "revision": "6feda28cba29ea564c76a75b2c77f9af1fbc56e6",
+      "role": "community_mirror",
+      "gated": false,
+      "card_data": {
+        "task_categories": [
+          "text-classification"
+        ],
+        "language": [
+          "vi"
+        ],
+        "size_categories": [
+          "1K<n<10K"
+        ]
+      },
+      "url": "https://huggingface.co/datasets/tridm/UIT-VSMEC",
+      "files": [
+        {
+          "path": "data/raw/uit_vsmec/README.md",
+          "source_path": "README.md",
+          "url": "https://huggingface.co/datasets/tridm/UIT-VSMEC/resolve/6feda28cba29ea564c76a75b2c77f9af1fbc56e6/README.md",
+          "revision": "6feda28cba29ea564c76a75b2c77f9af1fbc56e6",
+          "status": "downloaded",
+          "bytes": 1165,
+          "sha256": "5fa8fcd47d6e210c981037a1c40a9baa18c8d2734bc5699cd4ba893ce25cafc9",
+          "downloaded_at_utc": "2026-12-01T02:27:45.042873+00:00"
+        },
+        {
+          "path": "data/raw/uit_vsmec/test.json",
+          "source_path": "test.json",
+          "url": "https://huggingface.co/datasets/tridm/UIT-VSMEC/resolve/6feda28cba29ea564c76a75b2c77f9af1fbc56e6/test.json",
+          "revision": "6feda28cba29ea564c76a75b2c77f9af1fbc56e6",
+          "status": "downloaded",
+          "bytes": 96404,
+          "sha256": "8af49fc8f9404fdf85d7b9164f86e3c7a34af149da7707067a9464a152646f79",
+          "downloaded_at_utc": "2026-12-01T02:27:46.810445+00:00"
+        },
+        {
+          "path": "data/raw/uit_vsmec/train.json",
+          "source_path": "train.json",
+          "url": "https://huggingface.co/datasets/tridm/UIT-VSMEC/resolve/6feda28cba29ea564c76a75b2c77f9af1fbc56e6/train.json",
+          "revision": "6feda28cba29ea564c76a75b2c77f9af1fbc56e6",
+          "status": "downloaded",
+          "bytes": 777323,
+          "sha256": "8fa9921a33d6024de0b4bf96c5887710d1b855aa502d9f21543108ded0640b8e",
+          "downloaded_at_utc": "2026-12-01T02:27:46.990440+00:00"
+        },
+        {
+          "path": "data/raw/uit_vsmec/valid.json",
+          "source_path": "valid.json",
+          "url": "https://huggingface.co/datasets/tridm/UIT-VSMEC/resolve/6feda28cba29ea564c76a75b2c77f9af1fbc56e6/valid.json",
+          "revision": "6feda28cba29ea564c76a75b2c77f9af1fbc56e6",
+          "status": "downloaded",
+          "bytes": 96642,
+          "sha256": "98980c6f4ea08f5073fe65f9d16507f65109ed4e92c640534edd01abda831f4b",
+          "downloaded_at_utc": "2026-12-01T02:27:47.442865+00:00"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "name": "uit_vsmec_crosscheck",
+      "provider": "huggingface",
+      "repo": "visolex/UIT-VSMEC",
+      "requested_revision": "main",
+      "revision": "57e72593e9e89c66721008fb2f74c2ec4edfb7a1",
+      "role": "secondary_mirror_crosscheck",
+      "gated": false,
+      "card_data": {
+        "task_categories": [
+          "text-classification"
+        ],
+        "language": [
+          "vi"
+        ]
+      },
+      "url": "https://huggingface.co/datasets/visolex/UIT-VSMEC",
+      "files": [
+        {
+          "path": "data/raw/uit_vsmec_crosscheck/README.md",
+          "source_path": "README.md",
+          "url": "https://huggingface.co/datasets/visolex/UIT-VSMEC/resolve/57e72593e9e89c66721008fb2f74c2ec4edfb7a1/README.md",
+          "revision": "57e72593e9e89c66721008fb2f74c2ec4edfb7a1",
+          "status": "downloaded",
+          "bytes": 2701,
+          "sha256": "b9eaaa9b5b70fe271f738e45d425883969da963351d984500401f293fa27dce9",
+          "downloaded_at_utc": "2026-12-01T02:27:46.798443+00:00"
+        },
+        {
+          "path": "data/raw/uit_vsmec_crosscheck/VSMEC.csv",
+          "source_path": "VSMEC.csv",
+          "url": "https://huggingface.co/datasets/visolex/UIT-VSMEC/resolve/57e72593e9e89c66721008fb2f74c2ec4edfb7a1/VSMEC.csv",
+          "revision": "57e72593e9e89c66721008fb2f74c2ec4edfb7a1",
+          "status": "downloaded",
+          "bytes": 686761,
+          "sha256": "4c4e185bbce0d18103ef13bd0fe355cf9590ab9720d131988d54b0a6c5e6a927",
+          "downloaded_at_utc": "2026-12-01T02:27:47.291440+00:00"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "name": "vigoemotions",
+      "provider": "huggingface",
+      "repo": "uitnlp/vigoemotions",
+      "requested_revision": "main",
+      "revision": "30f14fcef576a641929a3ec0cbc8194caa4f8d3d",
+      "role": "author_source",
+      "gated": "auto",
+      "card_data": {
+        "license": "mit",
+        "task_categories": [
+          "text-classification"
+        ],
+        "language": [
+          "vi"
+        ],
+        "pretty_name": "ViGoEmtions",
+        "size_categories": [
+          "10K<n<100K"
+        ]
+      },
+      "url": "https://huggingface.co/datasets/uitnlp/vigoemotions",
+      "files": [
+        {
+          "path": "data/raw/vigoemotions/README.md",
+          "source_path": "README.md",
+          "url": "https://huggingface.co/datasets/uitnlp/vigoemotions/resolve/30f14fcef576a641929a3ec0cbc8194caa4f8d3d/README.md",
+          "revision": "30f14fcef576a641929a3ec0cbc8194caa4f8d3d",
+          "status": "downloaded",
+          "bytes": 3798,
+          "sha256": "45a9a7d448d1e936429bbc4ec60e9e3f4839b31efeae3daf2464f1308909d953",
+          "downloaded_at_utc": "2026-12-01T02:27:47.043439+00:00"
+        },
+        {
+          "path": "data/raw/vigoemotions/test.csv",
+          "source_path": "test.csv",
+          "url": "https://huggingface.co/datasets/uitnlp/vigoemotions/resolve/30f14fcef576a641929a3ec0cbc8194caa4f8d3d/test.csv",
+          "revision": "30f14fcef576a641929a3ec0cbc8194caa4f8d3d",
+          "status": "access_failed",
+          "http_status": 403
+        },
+        {
+          "path": "data/raw/vigoemotions/train.csv",
+          "source_path": "train.csv",
+          "url": "https://huggingface.co/datasets/uitnlp/vigoemotions/resolve/30f14fcef576a641929a3ec0cbc8194caa4f8d3d/train.csv",
+          "revision": "30f14fcef576a641929a3ec0cbc8194caa4f8d3d",
+          "status": "access_failed",
+          "http_status": 403
+        },
+        {
+          "path": "data/raw/vigoemotions/val.csv",
+          "source_path": "val.csv",
+          "url": "https://huggingface.co/datasets/uitnlp/vigoemotions/resolve/30f14fcef576a641929a3ec0cbc8194caa4f8d3d/val.csv",
+          "revision": "30f14fcef576a641929a3ec0cbc8194caa4f8d3d",
+          "status": "access_failed",
+          "http_status": 403
+        }
+      ],
+      "status": "incomplete"
+    },
+    {
+      "name": "vihsd_hf",
+      "provider": "huggingface",
+      "repo": "uitnlp/vihsd",
+      "requested_revision": "main",
+      "revision": "88e81b36ca376867640dad9df295e0f7d499ab80",
+      "role": "author_source_crosscheck",
+      "gated": "auto",
+      "card_data": {
+        "license": "mit",
+        "task_categories": [
+          "text-classification"
+        ],
+        "language": [
+          "vi"
+        ],
+        "pretty_name": "ViHSD",
+        "size_categories": [
+          "10K<n<100K"
+        ]
+      },
+      "url": "https://huggingface.co/datasets/uitnlp/vihsd",
+      "files": [
+        {
+          "path": "data/raw/vihsd_hf/README.md",
+          "source_path": "README.md",
+          "url": "https://huggingface.co/datasets/uitnlp/vihsd/resolve/88e81b36ca376867640dad9df295e0f7d499ab80/README.md",
+          "revision": "88e81b36ca376867640dad9df295e0f7d499ab80",
+          "status": "downloaded",
+          "bytes": 1356,
+          "sha256": "b3808dde96480ad33c4aab51c00c3cbe7e6cddd91f06824fbb06624c80cd465c",
+          "downloaded_at_utc": "2026-12-01T02:27:48.384409+00:00"
+        },
+        {
+          "path": "data/raw/vihsd_hf/dev.csv",
+          "source_path": "dev.csv",
+          "url": "https://huggingface.co/datasets/uitnlp/vihsd/resolve/88e81b36ca376867640dad9df295e0f7d499ab80/dev.csv",
+          "revision": "88e81b36ca376867640dad9df295e0f7d499ab80",
+          "status": "access_failed",
+          "http_status": 403
+        },
+        {
+          "path": "data/raw/vihsd_hf/test.csv",
+          "source_path": "test.csv",
+          "url": "https://huggingface.co/datasets/uitnlp/vihsd/resolve/88e81b36ca376867640dad9df295e0f7d499ab80/test.csv",
+          "revision": "88e81b36ca376867640dad9df295e0f7d499ab80",
+          "status": "access_failed",
+          "http_status": 403
+        },
+        {
+          "path": "data/raw/vihsd_hf/train.csv",
+          "source_path": "train.csv",
+          "url": "https://huggingface.co/datasets/uitnlp/vihsd/resolve/88e81b36ca376867640dad9df295e0f7d499ab80/train.csv",
+          "revision": "88e81b36ca376867640dad9df295e0f7d499ab80",
+          "status": "access_failed",
+          "http_status": 403
+        }
+      ],
+      "status": "incomplete"
+    },
+    {
+      "name": "vihos",
+      "provider": "huggingface",
+      "repo": "phusroyal/ViHOS",
+      "requested_revision": "main",
+      "revision": "d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b",
+      "role": "author_source",
+      "gated": false,
+      "card_data": {
+        "annotations_creators": [
+          "crowdsourced"
+        ],
+        "license": "mit",
+        "multilinguality": [
+          "monolingual"
+        ],
+        "source_datasets": [
+          "original"
+        ],
+        "task_ids": [
+          "hate-speech-detection"
+        ],
+        "task_categories": [
+          "text-classification",
+          "token-classification"
+        ],
+        "language": [
+          "vi"
+        ],
+        "pretty_name": "ViHOS - Vietnamese Hate and Offensive Spans Dataset",
+        "size_categories": [
+          "10K<n<100K"
+        ],
+        "configs": [
+          {
+            "config_name": "default",
+            "data_files": [
+              {
+                "split": "train_sequence_labeling",
+                "path": [
+                  "train_sequence_labeling/syllable/train_BIO_syllable.csv",
+                  "train_sequence_labeling/syllable/dev_BIO_syllable.csv",
+                  "train_sequence_labeling/syllable/test_BIO_syllable.csv",
+                  "train_sequence_labeling/word/train_BIO_syllable.csv",
+                  "train_sequence_labeling/word/dev_BIO_syllable.csv",
+                  "train_sequence_labeling/word/test_BIO_syllable.csv"
+                ]
+              },
+              {
+                "split": "train_span_extraction",
+                "path": [
+                  "train_span_extraction/train.csv",
+                  "train_span_extraction/dev.csv"
+                ]
+              },
+              {
+                "split": "test",
+                "path": "test/test.csv"
+              }
+            ]
+          }
+        ]
+      },
+      "url": "https://huggingface.co/datasets/phusroyal/ViHOS",
+      "files": [
+        {
+          "path": "data/raw/vihos/README.md",
+          "source_path": "README.md",
+          "url": "https://huggingface.co/datasets/phusroyal/ViHOS/resolve/d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b/README.md",
+          "revision": "d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b",
+          "status": "downloaded",
+          "bytes": 8356,
+          "sha256": "75c4ee68503279368c67d37b7c90a2250ddd3c68ccaf5d60330b7bea8372a77a",
+          "downloaded_at_utc": "2026-12-01T02:27:50.034144+00:00"
+        },
+        {
+          "path": "data/raw/vihos/ViHOS.py",
+          "source_path": "ViHOS.py",
+          "url": "https://huggingface.co/datasets/phusroyal/ViHOS/resolve/d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b/ViHOS.py",
+          "revision": "d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b",
+          "status": "downloaded",
+          "bytes": 2607,
+          "sha256": "8748242d79bae6c4f916e2c033c9624d0228794e1f5ea2a999ed65ced86a5358",
+          "downloaded_at_utc": "2026-12-01T02:27:50.513985+00:00"
+        },
+        {
+          "path": "data/raw/vihos/test/test.csv",
+          "source_path": "test/test.csv",
+          "url": "https://huggingface.co/datasets/phusroyal/ViHOS/resolve/d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b/test/test.csv",
+          "revision": "d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b",
+          "status": "downloaded",
+          "bytes": 121774,
+          "sha256": "0c8d09f1e9d649ac206619a717610e805001c4e74d13325f16b931ddd43c3cd8",
+          "downloaded_at_utc": "2026-12-01T02:27:50.066471+00:00"
+        },
+        {
+          "path": "data/raw/vihos/train_sequence_labeling/syllable/dev_BIO_syllable.csv",
+          "source_path": "train_sequence_labeling/syllable/dev_BIO_syllable.csv",
+          "url": "https://huggingface.co/datasets/phusroyal/ViHOS/resolve/d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b/train_sequence_labeling/syllable/dev_BIO_syllable.csv",
+          "revision": "d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b",
+          "status": "downloaded",
+          "bytes": 323710,
+          "sha256": "70406f825964ec73bb2e52b430e6807fed5d91dafeff9b0684c203df45e57291",
+          "downloaded_at_utc": "2026-12-01T02:27:51.166569+00:00"
+        },
+        {
+          "path": "data/raw/vihos/train_sequence_labeling/syllable/test_BIO_syllable.csv",
+          "source_path": "train_sequence_labeling/syllable/test_BIO_syllable.csv",
+          "url": "https://huggingface.co/datasets/phusroyal/ViHOS/resolve/d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b/train_sequence_labeling/syllable/test_BIO_syllable.csv",
+          "revision": "d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b",
+          "status": "downloaded",
+          "bytes": 311224,
+          "sha256": "29f3740969a2200a143c59c788c61edcd80fefdc9d50e6cd65ff393888f93be0",
+          "downloaded_at_utc": "2026-12-01T02:27:51.308580+00:00"
+        },
+        {
+          "path": "data/raw/vihos/train_sequence_labeling/syllable/train_BIO_syllable.csv",
+          "source_path": "train_sequence_labeling/syllable/train_BIO_syllable.csv",
+          "url": "https://huggingface.co/datasets/phusroyal/ViHOS/resolve/d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b/train_sequence_labeling/syllable/train_BIO_syllable.csv",
+          "revision": "d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b",
+          "status": "downloaded",
+          "bytes": 2803673,
+          "sha256": "036ef6afa5efbe1dc0a0826e4c41e512c421761fb763e1915d361d0d012332ba",
+          "downloaded_at_utc": "2026-12-01T02:27:52.504052+00:00"
+        },
+        {
+          "path": "data/raw/vihos/train_sequence_labeling/word/dev_BIO_Word.csv",
+          "source_path": "train_sequence_labeling/word/dev_BIO_Word.csv",
+          "url": "https://huggingface.co/datasets/phusroyal/ViHOS/resolve/d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b/train_sequence_labeling/word/dev_BIO_Word.csv",
+          "revision": "d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b",
+          "status": "downloaded",
+          "bytes": 314759,
+          "sha256": "e9346bcdf40a834b9647aa2f14cdb44cca4c18e01973df7398b1f0250a7fc060",
+          "downloaded_at_utc": "2026-12-01T02:27:52.293343+00:00"
+        },
+        {
+          "path": "data/raw/vihos/train_sequence_labeling/word/test_BIO_Word.csv",
+          "source_path": "train_sequence_labeling/word/test_BIO_Word.csv",
+          "url": "https://huggingface.co/datasets/phusroyal/ViHOS/resolve/d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b/train_sequence_labeling/word/test_BIO_Word.csv",
+          "revision": "d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b",
+          "status": "downloaded",
+          "bytes": 302883,
+          "sha256": "232a07a3d912a74b05792dd24f55b1f2005108d4afa64295f4e695a8da8d496c",
+          "downloaded_at_utc": "2026-12-01T02:27:51.470827+00:00"
+        },
+        {
+          "path": "data/raw/vihos/train_sequence_labeling/word/train_BIO_Word.csv",
+          "source_path": "train_sequence_labeling/word/train_BIO_Word.csv",
+          "url": "https://huggingface.co/datasets/phusroyal/ViHOS/resolve/d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b/train_sequence_labeling/word/train_BIO_Word.csv",
+          "revision": "d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b",
+          "status": "downloaded",
+          "bytes": 2717454,
+          "sha256": "e7c0242d526b7303bb2acd898ba1247027da8aeacfbea6ebee18effc83dc6678",
+          "downloaded_at_utc": "2026-12-01T02:27:52.249344+00:00"
+        },
+        {
+          "path": "data/raw/vihos/train_span_extraction/dev.csv",
+          "source_path": "train_span_extraction/dev.csv",
+          "url": "https://huggingface.co/datasets/phusroyal/ViHOS/resolve/d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b/train_span_extraction/dev.csv",
+          "revision": "d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b",
+          "status": "downloaded",
+          "bytes": 127675,
+          "sha256": "cbc682a6fd6750de2fc79e211b07a4be63ac355110a35bd2f1a8922239534712",
+          "downloaded_at_utc": "2026-12-01T02:27:52.457022+00:00"
+        },
+        {
+          "path": "data/raw/vihos/train_span_extraction/train.csv",
+          "source_path": "train_span_extraction/train.csv",
+          "url": "https://huggingface.co/datasets/phusroyal/ViHOS/resolve/d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b/train_span_extraction/train.csv",
+          "revision": "d465cb3b2a3f23fb0fb4a95687d80d2f6a0ccf2b",
+          "status": "downloaded",
+          "bytes": 1004691,
+          "sha256": "b225cf257b5ce7c77e275ba900ffc6fee490ae0a1936afc98e250040e418adac",
+          "downloaded_at_utc": "2026-12-01T02:27:54.061371+00:00"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "name": "vilexnorm_hf",
+      "provider": "huggingface",
+      "repo": "visolex/ViLexNorm",
+      "requested_revision": "main",
+      "revision": "bde58f93bb307f06e7fd127bb9ec2afecc696db8",
+      "role": "secondary_mirror_crosscheck",
+      "gated": false,
+      "card_data": {
+        "task_categories": [
+          "token-classification"
+        ],
+        "language": [
+          "vi"
+        ]
+      },
+      "url": "https://huggingface.co/datasets/visolex/ViLexNorm",
+      "files": [
+        {
+          "path": "data/raw/vilexnorm_hf/README.md",
+          "source_path": "README.md",
+          "url": "https://huggingface.co/datasets/visolex/ViLexNorm/resolve/bde58f93bb307f06e7fd127bb9ec2afecc696db8/README.md",
+          "revision": "bde58f93bb307f06e7fd127bb9ec2afecc696db8",
+          "status": "downloaded",
+          "bytes": 3445,
+          "sha256": "b69c0c15da2b8c49925c92d14c74991bac224198763aefecac96b701ab26ec0f",
+          "downloaded_at_utc": "2026-12-01T02:27:52.895017+00:00"
+        },
+        {
+          "path": "data/raw/vilexnorm_hf/ViLexNorm.csv",
+          "source_path": "ViLexNorm.csv",
+          "url": "https://huggingface.co/datasets/visolex/ViLexNorm/resolve/bde58f93bb307f06e7fd127bb9ec2afecc696db8/ViLexNorm.csv",
+          "revision": "bde58f93bb307f06e7fd127bb9ec2afecc696db8",
+          "status": "downloaded",
+          "bytes": 3727811,
+          "sha256": "89a5afce1dac83de0f55291f36052840534910e80100b0ff3cd214583c61ee5b",
+          "downloaded_at_utc": "2026-12-01T02:27:55.676513+00:00"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "name": "viisa_hf",
+      "provider": "huggingface",
+      "repo": "HiAmNear/ViISA",
+      "requested_revision": "main",
+      "revision": "5370997599f21afa8dba06080b535e657b76b840",
+      "role": "unverified_mirror_not_gold",
+      "gated": false,
+      "card_data": {},
+      "url": "https://huggingface.co/datasets/HiAmNear/ViISA",
+      "files": [
+        {
+          "path": "data/raw/viisa_hf/dev.csv",
+          "source_path": "dev.csv",
+          "url": "https://huggingface.co/datasets/HiAmNear/ViISA/resolve/5370997599f21afa8dba06080b535e657b76b840/dev.csv",
+          "revision": "5370997599f21afa8dba06080b535e657b76b840",
+          "status": "downloaded",
+          "bytes": 316069,
+          "sha256": "0f4578828b61311c10e06ba9a39c132c46ee8f50f51f226e6a7d9368b709835d",
+          "downloaded_at_utc": "2026-12-01T02:27:54.828415+00:00"
+        },
+        {
+          "path": "data/raw/viisa_hf/test.csv",
+          "source_path": "test.csv",
+          "url": "https://huggingface.co/datasets/HiAmNear/ViISA/resolve/5370997599f21afa8dba06080b535e657b76b840/test.csv",
+          "revision": "5370997599f21afa8dba06080b535e657b76b840",
+          "status": "downloaded",
+          "bytes": 317251,
+          "sha256": "e37198d0080828fb4fa255925e732a54a003ddb838a94a1a8fcec03e566d009b",
+          "downloaded_at_utc": "2026-12-01T02:27:54.099406+00:00"
+        },
+        {
+          "path": "data/raw/viisa_hf/train.csv",
+          "source_path": "train.csv",
+          "url": "https://huggingface.co/datasets/HiAmNear/ViISA/resolve/5370997599f21afa8dba06080b535e657b76b840/train.csv",
+          "revision": "5370997599f21afa8dba06080b535e657b76b840",
+          "status": "downloaded",
+          "bytes": 1486515,
+          "sha256": "ddc56c5dd67dd7bc7d90fb68f4f30a7ae4763ef02e331a3791cb3e67701c1c85",
+          "downloaded_at_utc": "2026-12-01T02:27:54.359372+00:00"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "name": "aivivn_hf",
+      "provider": "huggingface",
+      "repo": "HelloWorld2307/aivivn_test",
+      "requested_revision": "main",
+      "revision": "80d7042802aa5014a72da466f7f661c49e8ca6cf",
+      "role": "unverified_mirror_crosscheck",
+      "gated": false,
+      "card_data": {},
+      "url": "https://huggingface.co/datasets/HelloWorld2307/aivivn_test",
+      "files": [
+        {
+          "path": "data/raw/aivivn_hf/README.md",
+          "source_path": "README.md",
+          "url": "https://huggingface.co/datasets/HelloWorld2307/aivivn_test/resolve/80d7042802aa5014a72da466f7f661c49e8ca6cf/README.md",
+          "revision": "80d7042802aa5014a72da466f7f661c49e8ca6cf",
+          "status": "downloaded",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "downloaded_at_utc": "2026-12-01T02:27:53.889999+00:00"
+        },
+        {
+          "path": "data/raw/aivivn_hf/aivivn_test.csv",
+          "source_path": "aivivn_test.csv",
+          "url": "https://huggingface.co/datasets/HelloWorld2307/aivivn_test/resolve/80d7042802aa5014a72da466f7f661c49e8ca6cf/aivivn_test.csv",
+          "revision": "80d7042802aa5014a72da466f7f661c49e8ca6cf",
+          "status": "downloaded",
+          "bytes": 1414682,
+          "sha256": "e1e0b1e4d4eafe02dc86851289cbeedc08c054fb9e9b26b2d66d5f8d46d67e23",
+          "downloaded_at_utc": "2026-12-01T02:27:56.740330+00:00"
+        },
+        {
+          "path": "data/raw/aivivn_hf/aivivn_train.csv",
+          "source_path": "aivivn_train.csv",
+          "url": "https://huggingface.co/datasets/HelloWorld2307/aivivn_test/resolve/80d7042802aa5014a72da466f7f661c49e8ca6cf/aivivn_train.csv",
+          "revision": "80d7042802aa5014a72da466f7f661c49e8ca6cf",
+          "status": "downloaded",
+          "bytes": 2083688,
+          "sha256": "f5d533561db380fc2ffc9db36d9134f77215c6c75a2036a350c6d59804c15ca8",
+          "downloaded_at_utc": "2026-12-01T02:27:57.210855+00:00"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "name": "vigoemotions_github",
+      "provider": "github",
+      "repo": "ricardo-tran/ViGoEmotions",
+      "revision": "09b082d829920d08ab3c24535fbc730a5f377a14",
+      "role": "author_public_source",
+      "url": "https://github.com/ricardo-tran/ViGoEmotions",
+      "files": [
+        {
+          "path": "data/raw/vigoemotions_github/README.md",
+          "source_path": "README.md",
+          "url": "https://raw.githubusercontent.com/ricardo-tran/ViGoEmotions/09b082d829920d08ab3c24535fbc730a5f377a14/README.md",
+          "revision": "09b082d829920d08ab3c24535fbc730a5f377a14",
+          "status": "downloaded",
+          "bytes": 3786,
+          "sha256": "da3afeb55ea148e2a06b39ed417dce6bd110055b2b2687a2e44f13ce10e25e9a",
+          "downloaded_at_utc": "2026-12-01T02:29:39.281899+00:00"
+        },
+        {
+          "path": "data/raw/vigoemotions_github/annotation/google_annotator_gemini_2_0f_public.ipynb",
+          "source_path": "annotation/google_annotator_gemini_2_0f_public.ipynb",
+          "url": "https://raw.githubusercontent.com/ricardo-tran/ViGoEmotions/09b082d829920d08ab3c24535fbc730a5f377a14/annotation/google_annotator_gemini_2_0f_public.ipynb",
+          "revision": "09b082d829920d08ab3c24535fbc730a5f377a14",
+          "status": "downloaded",
+          "bytes": 30766,
+          "sha256": "5a48c672b4ee06934290a7dbbd7027fca94f79aeb417aa000a56d6153e813af7",
+          "downloaded_at_utc": "2026-12-01T02:29:39.354474+00:00"
+        },
+        {
+          "path": "data/raw/vigoemotions_github/annotation/google_annotator_gemma_3_public.ipynb",
+          "source_path": "annotation/google_annotator_gemma_3_public.ipynb",
+          "url": "https://raw.githubusercontent.com/ricardo-tran/ViGoEmotions/09b082d829920d08ab3c24535fbc730a5f377a14/annotation/google_annotator_gemma_3_public.ipynb",
+          "revision": "09b082d829920d08ab3c24535fbc730a5f377a14",
+          "status": "downloaded",
+          "bytes": 30852,
+          "sha256": "69eec2c38a5cacf19c3d35c853ff0e3b67fd4ee9c36e269c9588dd902768952b",
+          "downloaded_at_utc": "2026-12-01T02:29:39.338963+00:00"
+        },
+        {
+          "path": "data/raw/vigoemotions_github/annotation/groq_annotator_llama_3_70b_public.ipynb",
+          "source_path": "annotation/groq_annotator_llama_3_70b_public.ipynb",
+          "url": "https://raw.githubusercontent.com/ricardo-tran/ViGoEmotions/09b082d829920d08ab3c24535fbc730a5f377a14/annotation/groq_annotator_llama_3_70b_public.ipynb",
+          "revision": "09b082d829920d08ab3c24535fbc730a5f377a14",
+          "status": "downloaded",
+          "bytes": 30422,
+          "sha256": "a4a68a4cf76febfd02c58c7ce47e61efd66ab77729bc92a6fdae960bbabb09f3",
+          "downloaded_at_utc": "2026-12-01T02:29:39.675083+00:00"
+        },
+        {
+          "path": "data/raw/vigoemotions_github/annotation/llm_guideline_official.md",
+          "source_path": "annotation/llm_guideline_official.md",
+          "url": "https://raw.githubusercontent.com/ricardo-tran/ViGoEmotions/09b082d829920d08ab3c24535fbc730a5f377a14/annotation/llm_guideline_official.md",
+          "revision": "09b082d829920d08ab3c24535fbc730a5f377a14",
+          "status": "downloaded",
+          "bytes": 6457,
+          "sha256": "47777588d9b61e1f12c7ca59889848eb03584b770ab2dc7953f63c8a78fb8972",
+          "downloaded_at_utc": "2026-12-01T02:29:39.753304+00:00"
+        },
+        {
+          "path": "data/raw/vigoemotions_github/corpus/dataset_V1.xlsx",
+          "source_path": "corpus/dataset_V1.xlsx",
+          "url": "https://raw.githubusercontent.com/ricardo-tran/ViGoEmotions/09b082d829920d08ab3c24535fbc730a5f377a14/corpus/dataset_V1.xlsx",
+          "revision": "09b082d829920d08ab3c24535fbc730a5f377a14",
+          "status": "downloaded",
+          "bytes": 1222815,
+          "sha256": "d5ab4a9212d62188398cbf7fe36a4c248290ee22c4c524f07363846388f06e04",
+          "downloaded_at_utc": "2026-12-01T02:29:40.820191+00:00"
+        },
+        {
+          "path": "data/raw/vigoemotions_github/corpus/label_dict.json",
+          "source_path": "corpus/label_dict.json",
+          "url": "https://raw.githubusercontent.com/ricardo-tran/ViGoEmotions/09b082d829920d08ab3c24535fbc730a5f377a14/corpus/label_dict.json",
+          "revision": "09b082d829920d08ab3c24535fbc730a5f377a14",
+          "status": "downloaded",
+          "bytes": 634,
+          "sha256": "5015c6952d46df7fb1fafebedb9313bfff517e777fe3a80f2324a0f4bf0a371e",
+          "downloaded_at_utc": "2026-12-01T02:29:40.528383+00:00"
+        },
+        {
+          "path": "data/raw/vigoemotions_github/corpus/test.csv",
+          "source_path": "corpus/test.csv",
+          "url": "https://raw.githubusercontent.com/ricardo-tran/ViGoEmotions/09b082d829920d08ab3c24535fbc730a5f377a14/corpus/test.csv",
+          "revision": "09b082d829920d08ab3c24535fbc730a5f377a14",
+          "status": "downloaded",
+          "bytes": 226985,
+          "sha256": "620814a67ad5297cdcdac6369dbb223b4e95030b7b525d4466302f0288418e33",
+          "downloaded_at_utc": "2026-12-01T02:29:41.386194+00:00"
+        },
+        {
+          "path": "data/raw/vigoemotions_github/corpus/train.csv",
+          "source_path": "corpus/train.csv",
+          "url": "https://raw.githubusercontent.com/ricardo-tran/ViGoEmotions/09b082d829920d08ab3c24535fbc730a5f377a14/corpus/train.csv",
+          "revision": "09b082d829920d08ab3c24535fbc730a5f377a14",
+          "status": "downloaded",
+          "bytes": 1748331,
+          "sha256": "9abcb2b7d9fadd9da043a3af43e8ee569f7099d87d20daf39a69e7e1a76c5624",
+          "downloaded_at_utc": "2026-12-01T02:29:41.915230+00:00"
+        },
+        {
+          "path": "data/raw/vigoemotions_github/corpus/val.csv",
+          "source_path": "corpus/val.csv",
+          "url": "https://raw.githubusercontent.com/ricardo-tran/ViGoEmotions/09b082d829920d08ab3c24535fbc730a5f377a14/corpus/val.csv",
+          "revision": "09b082d829920d08ab3c24535fbc730a5f377a14",
+          "status": "downloaded",
+          "bytes": 219342,
+          "sha256": "d3a473a65bf10d3d07423306a4324e94c9979d42d58f6a05cceb4cc1cc4fcab0",
+          "downloaded_at_utc": "2026-12-01T02:29:41.076195+00:00"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "name": "aivivn",
+      "provider": "github",
+      "repo": "VietHoang1512/aivivn-sentiment-classification",
+      "revision": "20dfcc413374e79c09e6d7de9e2728945b18bea0",
+      "role": "competition_participant_archive",
+      "url": "https://github.com/VietHoang1512/aivivn-sentiment-classification",
+      "files": [
+        {
+          "path": "data/raw/aivivn/README.md",
+          "source_path": "README.md",
+          "url": "https://raw.githubusercontent.com/VietHoang1512/aivivn-sentiment-classification/20dfcc413374e79c09e6d7de9e2728945b18bea0/README.md",
+          "revision": "20dfcc413374e79c09e6d7de9e2728945b18bea0",
+          "status": "downloaded",
+          "bytes": 3087,
+          "sha256": "6b7e0316e0572dbc36454cb059d7a9dccf70af9cf5ddab8a922a949a692cd7a0",
+          "downloaded_at_utc": "2026-12-01T02:27:54.808421+00:00"
+        },
+        {
+          "path": "data/raw/aivivn/data/preprocess.py",
+          "source_path": "data/preprocess.py",
+          "url": "https://raw.githubusercontent.com/VietHoang1512/aivivn-sentiment-classification/20dfcc413374e79c09e6d7de9e2728945b18bea0/data/preprocess.py",
+          "revision": "20dfcc413374e79c09e6d7de9e2728945b18bea0",
+          "status": "downloaded",
+          "bytes": 990,
+          "sha256": "1aabd11dc089c424fab58a42092dfb12fa3ad24f1c9f245a1dd6225b70673f2b",
+          "downloaded_at_utc": "2026-12-01T02:27:55.370511+00:00"
+        },
+        {
+          "path": "data/raw/aivivn/data/sample_submission.csv",
+          "source_path": "data/sample_submission.csv",
+          "url": "https://raw.githubusercontent.com/VietHoang1512/aivivn-sentiment-classification/20dfcc413374e79c09e6d7de9e2728945b18bea0/data/sample_submission.csv",
+          "revision": "20dfcc413374e79c09e6d7de9e2728945b18bea0",
+          "status": "downloaded",
+          "bytes": 164725,
+          "sha256": "b3d7f7d1b87d3f7a137333ee0d36ffb39593e3fd2886c31a4e7657e9ba5412e0",
+          "downloaded_at_utc": "2026-12-01T02:27:55.892511+00:00"
+        },
+        {
+          "path": "data/raw/aivivn/data/test.crash",
+          "source_path": "data/test.crash",
+          "url": "https://raw.githubusercontent.com/VietHoang1512/aivivn-sentiment-classification/20dfcc413374e79c09e6d7de9e2728945b18bea0/data/test.crash",
+          "revision": "20dfcc413374e79c09e6d7de9e2728945b18bea0",
+          "status": "downloaded",
+          "bytes": 1504165,
+          "sha256": "f52a1c761555f6c18b2f8a355f3039f8367efa982f61a16501d9e80b5c25915b",
+          "downloaded_at_utc": "2026-12-01T02:27:56.293178+00:00"
+        },
+        {
+          "path": "data/raw/aivivn/data/test.csv",
+          "source_path": "data/test.csv",
+          "url": "https://raw.githubusercontent.com/VietHoang1512/aivivn-sentiment-classification/20dfcc413374e79c09e6d7de9e2728945b18bea0/data/test.csv",
+          "revision": "20dfcc413374e79c09e6d7de9e2728945b18bea0",
+          "status": "downloaded",
+          "bytes": 1407408,
+          "sha256": "bb89e8726338b9e24a910a080b05093378cf3c2373a7597364a3764c1eda8a03",
+          "downloaded_at_utc": "2026-12-01T02:27:56.797891+00:00"
+        },
+        {
+          "path": "data/raw/aivivn/data/train.crash",
+          "source_path": "data/train.crash",
+          "url": "https://raw.githubusercontent.com/VietHoang1512/aivivn-sentiment-classification/20dfcc413374e79c09e6d7de9e2728945b18bea0/data/train.crash",
+          "revision": "20dfcc413374e79c09e6d7de9e2728945b18bea0",
+          "status": "downloaded",
+          "bytes": 2258301,
+          "sha256": "3525b48d4722940bcf18670eb6a051092dc111e59e179898107dc03399449ec8",
+          "downloaded_at_utc": "2026-12-01T02:27:57.031854+00:00"
+        },
+        {
+          "path": "data/raw/aivivn/data/train.csv",
+          "source_path": "data/train.csv",
+          "url": "https://raw.githubusercontent.com/VietHoang1512/aivivn-sentiment-classification/20dfcc413374e79c09e6d7de9e2728945b18bea0/data/train.csv",
+          "revision": "20dfcc413374e79c09e6d7de9e2728945b18bea0",
+          "status": "downloaded",
+          "bytes": 2105692,
+          "sha256": "d130d45859c4d7146e387ef284232183b56b1e03f076b60fcd22ef3ef0dda9aa",
+          "downloaded_at_utc": "2026-12-01T02:27:57.419857+00:00"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "name": "viisa",
+      "provider": "github",
+      "repo": "HuyGiaLuu/ViISA",
+      "revision": "bd9268ed82f899a8aed9dfdaba4df508d5c9049e",
+      "role": "author_source",
+      "url": "https://github.com/HuyGiaLuu/ViISA",
+      "files": [
+        {
+          "path": "data/raw/viisa/Implicit_Sentiment_VietNamese/Implicit_Sentiment.csv",
+          "source_path": "Implicit_Sentiment_VietNamese/Implicit_Sentiment.csv",
+          "url": "https://raw.githubusercontent.com/HuyGiaLuu/ViISA/bd9268ed82f899a8aed9dfdaba4df508d5c9049e/Implicit_Sentiment_VietNamese/Implicit_Sentiment.csv",
+          "revision": "bd9268ed82f899a8aed9dfdaba4df508d5c9049e",
+          "status": "downloaded",
+          "bytes": 38624,
+          "sha256": "8b1515e7e6cb7bd9c6ed5f8421d2726cf900338351bfdb035094f3d882b0376f",
+          "downloaded_at_utc": "2026-12-01T02:27:57.097856+00:00"
+        },
+        {
+          "path": "data/raw/viisa/Implicit_Sentiment_VietNamese/README.md",
+          "source_path": "Implicit_Sentiment_VietNamese/README.md",
+          "url": "https://raw.githubusercontent.com/HuyGiaLuu/ViISA/bd9268ed82f899a8aed9dfdaba4df508d5c9049e/Implicit_Sentiment_VietNamese/README.md",
+          "revision": "bd9268ed82f899a8aed9dfdaba4df508d5c9049e",
+          "status": "downloaded",
+          "bytes": 2536,
+          "sha256": "0e0e691a7753541955c7b1a94895b2ad7c5472a263bb966ebb80df52a1296054",
+          "downloaded_at_utc": "2026-12-01T02:27:57.331856+00:00"
+        },
+        {
+          "path": "data/raw/viisa/README.md",
+          "source_path": "README.md",
+          "url": "https://raw.githubusercontent.com/HuyGiaLuu/ViISA/bd9268ed82f899a8aed9dfdaba4df508d5c9049e/README.md",
+          "revision": "bd9268ed82f899a8aed9dfdaba4df508d5c9049e",
+          "status": "downloaded",
+          "bytes": 43,
+          "sha256": "c9a174222d670277c056eda426afa3ba20654107d86c2f1e82f7bd13ef52154d",
+          "downloaded_at_utc": "2026-12-01T02:27:57.778874+00:00"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "name": "vihsd",
+      "provider": "github",
+      "repo": "sonlam1102/vihsd",
+      "revision": "826ef5efdda8f397e8b76b1ac26e05edda20ded6",
+      "role": "author_source",
+      "url": "https://github.com/sonlam1102/vihsd",
+      "files": [
+        {
+          "path": "data/raw/vihsd/README.md",
+          "source_path": "README.md",
+          "url": "https://raw.githubusercontent.com/sonlam1102/vihsd/826ef5efdda8f397e8b76b1ac26e05edda20ded6/README.md",
+          "revision": "826ef5efdda8f397e8b76b1ac26e05edda20ded6",
+          "status": "downloaded",
+          "bytes": 2366,
+          "sha256": "da51ddac598aeb3ca5b3320e849aa832d4f019c7c7903a3fa2c515fa19f19d13",
+          "downloaded_at_utc": "2026-12-01T02:27:58.161888+00:00"
+        },
+        {
+          "path": "data/raw/vihsd/data/.gitkeep",
+          "source_path": "data/.gitkeep",
+          "url": "https://raw.githubusercontent.com/sonlam1102/vihsd/826ef5efdda8f397e8b76b1ac26e05edda20ded6/data/.gitkeep",
+          "revision": "826ef5efdda8f397e8b76b1ac26e05edda20ded6",
+          "status": "downloaded",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "downloaded_at_utc": "2026-12-01T02:27:58.296887+00:00"
+        },
+        {
+          "path": "data/raw/vihsd/data/vihsd.zip",
+          "source_path": "data/vihsd.zip",
+          "url": "https://raw.githubusercontent.com/sonlam1102/vihsd/826ef5efdda8f397e8b76b1ac26e05edda20ded6/data/vihsd.zip",
+          "revision": "826ef5efdda8f397e8b76b1ac26e05edda20ded6",
+          "status": "downloaded",
+          "bytes": 918842,
+          "sha256": "1d823c4c86a8aede83555c64da4e1be24146967aac6b30cdaf8603d4910f328d",
+          "downloaded_at_utc": "2026-12-01T02:27:59.160263+00:00"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "name": "vilexnorm",
+      "provider": "github",
+      "repo": "ngxtnhi/ViLexNorm",
+      "revision": "1070c6b9b00830fad278f48d9797df9ae1c942ac",
+      "role": "author_source",
+      "url": "https://github.com/ngxtnhi/ViLexNorm",
+      "files": [
+        {
+          "path": "data/raw/vilexnorm/README.md",
+          "source_path": "README.md",
+          "url": "https://raw.githubusercontent.com/ngxtnhi/ViLexNorm/1070c6b9b00830fad278f48d9797df9ae1c942ac/README.md",
+          "revision": "1070c6b9b00830fad278f48d9797df9ae1c942ac",
+          "status": "downloaded",
+          "bytes": 3094,
+          "sha256": "2080dd1180d680b7e652402947cae0da1f8c1c60b16c0024b5c36b3735590036",
+          "downloaded_at_utc": "2026-12-01T02:27:58.523849+00:00"
+        },
+        {
+          "path": "data/raw/vilexnorm/data/dev.csv",
+          "source_path": "data/dev.csv",
+          "url": "https://raw.githubusercontent.com/ngxtnhi/ViLexNorm/1070c6b9b00830fad278f48d9797df9ae1c942ac/data/dev.csv",
+          "revision": "1070c6b9b00830fad278f48d9797df9ae1c942ac",
+          "status": "downloaded",
+          "bytes": 155357,
+          "sha256": "c19c8334b903852ae0c549116a518ca8430a39b3042b6292a32b664dedd020d2",
+          "downloaded_at_utc": "2026-12-01T02:27:58.794847+00:00"
+        },
+        {
+          "path": "data/raw/vilexnorm/data/test.csv",
+          "source_path": "data/test.csv",
+          "url": "https://raw.githubusercontent.com/ngxtnhi/ViLexNorm/1070c6b9b00830fad278f48d9797df9ae1c942ac/data/test.csv",
+          "revision": "1070c6b9b00830fad278f48d9797df9ae1c942ac",
+          "status": "downloaded",
+          "bytes": 149943,
+          "sha256": "a631e9a346e9de6144d87e6388b3a037830b63adf176d2ade187381f07df85bb",
+          "downloaded_at_utc": "2026-12-01T02:27:58.964227+00:00"
+        },
+        {
+          "path": "data/raw/vilexnorm/data/train.csv",
+          "source_path": "data/train.csv",
+          "url": "https://raw.githubusercontent.com/ngxtnhi/ViLexNorm/1070c6b9b00830fad278f48d9797df9ae1c942ac/data/train.csv",
+          "revision": "1070c6b9b00830fad278f48d9797df9ae1c942ac",
+          "status": "downloaded",
+          "bytes": 1164631,
+          "sha256": "616757088b9103d6f39ea2f790e9469bde5c39f13cfcf0f676aaf840916fc8b1",
+          "downloaded_at_utc": "2026-12-01T02:27:59.531225+00:00"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "name": "visolex_dictionary",
+      "provider": "github",
+      "repo": "HaDung2002/visolex",
+      "revision": "53c62c728eb07610fafdde25df86f0340069ec19",
+      "role": "author_resource",
+      "url": "https://github.com/HaDung2002/visolex",
+      "files": [
+        {
+          "path": "data/raw/visolex_dictionary/LICENSE",
+          "source_path": "LICENSE",
+          "url": "https://raw.githubusercontent.com/HaDung2002/visolex/53c62c728eb07610fafdde25df86f0340069ec19/LICENSE",
+          "revision": "53c62c728eb07610fafdde25df86f0340069ec19",
+          "status": "downloaded",
+          "bytes": 1067,
+          "sha256": "6b1f5d9bf10898eaae0fefddc29dbabc5ac5b141d459658eb2db42f168a58afa",
+          "downloaded_at_utc": "2026-12-01T02:27:59.296229+00:00"
+        },
+        {
+          "path": "data/raw/visolex_dictionary/README.md",
+          "source_path": "README.md",
+          "url": "https://raw.githubusercontent.com/HaDung2002/visolex/53c62c728eb07610fafdde25df86f0340069ec19/README.md",
+          "revision": "53c62c728eb07610fafdde25df86f0340069ec19",
+          "status": "downloaded",
+          "bytes": 6562,
+          "sha256": "876c23e927af51f8b484385f158bdc68b2169eb6e6959ff8b74f9aa51e24ca67",
+          "downloaded_at_utc": "2026-12-01T02:27:59.443225+00:00"
+        },
+        {
+          "path": "data/raw/visolex_dictionary/dict/dictionary.json",
+          "source_path": "dict/dictionary.json",
+          "url": "https://raw.githubusercontent.com/HaDung2002/visolex/53c62c728eb07610fafdde25df86f0340069ec19/dict/dictionary.json",
+          "revision": "53c62c728eb07610fafdde25df86f0340069ec19",
+          "status": "downloaded",
+          "bytes": 1717044,
+          "sha256": "caa0bca0d4eaaeb02ebf4f7477219a0a487c7f299944da8863732984e33ab690",
+          "downloaded_at_utc": "2026-12-01T02:28:00.339877+00:00"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "name": "visolex_resources",
+      "provider": "github",
+      "repo": "AnhHoang0529/ViSoLex-Resources",
+      "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+      "role": "author_resource",
+      "url": "https://github.com/AnhHoang0529/ViSoLex-Resources",
+      "files": [
+        {
+          "path": "data/raw/visolex_resources/README.md",
+          "source_path": "README.md",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/README.md",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 5474,
+          "sha256": "8632f2822afd7aee789e9439be914a9359426129c9940f0976560ca0d043eaf9",
+          "downloaded_at_utc": "2026-12-01T02:27:59.996840+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/data/dev.csv",
+          "source_path": "data/dev.csv",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/data/dev.csv",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 627040,
+          "sha256": "6bc0ca3751e92dd487f729fa1e7926605a611755c676b12264d683c3ced28ad9",
+          "downloaded_at_utc": "2026-12-01T02:28:00.578856+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/data/test.csv",
+          "source_path": "data/test.csv",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/data/test.csv",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 602890,
+          "sha256": "e79111dd9d030d34d8e6dbb37ac48cff9ae9d8f27dc44eaad7066940f541e3db",
+          "downloaded_at_utc": "2026-12-01T02:28:00.825852+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/data/train.csv",
+          "source_path": "data/train.csv",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/data/train.csv",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 4674368,
+          "sha256": "a6be26bcd84545079d4a09fdc7cccb111878d56743d087f3fac5506acc698575",
+          "downloaded_at_utc": "2026-12-01T02:28:01.533942+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/data/unlabeled.csv",
+          "source_path": "data/unlabeled.csv",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/data/unlabeled.csv",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 51817189,
+          "sha256": "76fd8971edc17f3019a98bce70eed4ac6ba117952e3e3946edaf707acfe8569c",
+          "downloaded_at_utc": "2026-12-01T02:28:11.516939+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/LexNorm_dict_segment.json",
+          "source_path": "raw_data/ViLexNorm/LexNorm_dict_segment.json",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/LexNorm_dict_segment.json",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 88290,
+          "sha256": "4a4da67f5d6bf993b78abeda982882cc107123b8cdd8ebd40c92e7a1ebf4ecf3",
+          "downloaded_at_utc": "2026-12-01T02:28:00.890855+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/Token_data/Segment/ViLexNorm_segment.json",
+          "source_path": "raw_data/ViLexNorm/Token_data/Segment/ViLexNorm_segment.json",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/Token_data/Segment/ViLexNorm_segment.json",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 2535873,
+          "sha256": "f42a0ddb720842aa7ba3d2c23eccb0cb147681fa15504535b4053f26681afdc5",
+          "downloaded_at_utc": "2026-12-01T02:28:01.865944+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/Token_data/Segment/dev_segment.json",
+          "source_path": "raw_data/ViLexNorm/Token_data/Segment/dev_segment.json",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/Token_data/Segment/dev_segment.json",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 267976,
+          "sha256": "8318b661f1652990b67d5f36878e47968aaa143e1a6eba6b64530423cdec1c1f",
+          "downloaded_at_utc": "2026-12-01T02:28:01.733944+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/Token_data/Segment/test_segment.json",
+          "source_path": "raw_data/ViLexNorm/Token_data/Segment/test_segment.json",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/Token_data/Segment/test_segment.json",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 258365,
+          "sha256": "7787e46cb65c2c8cea730d1fe6332a91bfb94556f021552533a6890c184edc07",
+          "downloaded_at_utc": "2026-12-01T02:28:02.106939+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/Token_data/Segment/train_segment.json",
+          "source_path": "raw_data/ViLexNorm/Token_data/Segment/train_segment.json",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/Token_data/Segment/train_segment.json",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 2008572,
+          "sha256": "23821c681fc9395f543d6b6584e65aeff7f209a76e1eb9b5fae3854011c837b2",
+          "downloaded_at_utc": "2026-12-01T02:28:02.369935+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/Token_data/Syllable/ViLexNorm_syllable.json",
+          "source_path": "raw_data/ViLexNorm/Token_data/Syllable/ViLexNorm_syllable.json",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/Token_data/Syllable/ViLexNorm_syllable.json",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 2609414,
+          "sha256": "c97087883b8ea9a52c8f582b2a8848a63cbdc5e94946c17d8d6f3c94e93b8fd1",
+          "downloaded_at_utc": "2026-12-01T02:28:02.896103+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/Token_data/Syllable/dev_syllable.json",
+          "source_path": "raw_data/ViLexNorm/Token_data/Syllable/dev_syllable.json",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/Token_data/Syllable/dev_syllable.json",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 275930,
+          "sha256": "400a6362b8fe2aa14146f3506e6ac6a566cab4930b28d3e671dd7666dd1e0b7b",
+          "downloaded_at_utc": "2026-12-01T02:28:02.916152+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/Token_data/Syllable/test_syllable.json",
+          "source_path": "raw_data/ViLexNorm/Token_data/Syllable/test_syllable.json",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/Token_data/Syllable/test_syllable.json",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 266019,
+          "sha256": "f332807be17f4fba4ddac3726f1be0bb458e6e1bfac4b53fad149116d005a503",
+          "downloaded_at_utc": "2026-12-01T02:28:03.144155+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/Token_data/Syllable/train_syllable.json",
+          "source_path": "raw_data/ViLexNorm/Token_data/Syllable/train_syllable.json",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/Token_data/Syllable/train_syllable.json",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 2066487,
+          "sha256": "1a0d52d510774efeb34c2a4089528a8917bde52de1562ef666f715981edfcd7a",
+          "downloaded_at_utc": "2026-12-01T02:28:03.721205+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/ViLexNorm.csv",
+          "source_path": "raw_data/ViLexNorm/ViLexNorm.csv",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/ViLexNorm.csv",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 1431532,
+          "sha256": "2e6f32d042ae35ac48fdf2d28f2a11671038b1e16b70ba9c94e8683ec8f7a63b",
+          "downloaded_at_utc": "2026-12-01T02:28:03.649239+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/dev.csv",
+          "source_path": "raw_data/ViLexNorm/dev.csv",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/dev.csv",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 152441,
+          "sha256": "f989d856b86bd49dc5a625ffdd9a69e2511b54072929e46cee3d933a12c9ad32",
+          "downloaded_at_utc": "2026-12-01T02:28:04.055201+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/dictionary/LexNorm_dict_segment.json",
+          "source_path": "raw_data/ViLexNorm/dictionary/LexNorm_dict_segment.json",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/dictionary/LexNorm_dict_segment.json",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 88290,
+          "sha256": "4a4da67f5d6bf993b78abeda982882cc107123b8cdd8ebd40c92e7a1ebf4ecf3",
+          "downloaded_at_utc": "2026-12-01T02:28:04.035205+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/dictionary/LexNorm_dict_syllable.json",
+          "source_path": "raw_data/ViLexNorm/dictionary/LexNorm_dict_syllable.json",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/dictionary/LexNorm_dict_syllable.json",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 66908,
+          "sha256": "afcfa70524b315e085eaafebc0853af848a09418b5c25e9ec3925543bb46eb20",
+          "downloaded_at_utc": "2026-12-01T02:28:04.082200+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/dictionary/sorted_dict.json",
+          "source_path": "raw_data/ViLexNorm/dictionary/sorted_dict.json",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/dictionary/sorted_dict.json",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 92121,
+          "sha256": "254791ec97669e916929a19ffe4466e94332486fc58601d3934d13660ff9b49b",
+          "downloaded_at_utc": "2026-12-01T02:28:04.571350+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/raw_data/dev.csv",
+          "source_path": "raw_data/ViLexNorm/raw_data/dev.csv",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/raw_data/dev.csv",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 155357,
+          "sha256": "c19c8334b903852ae0c549116a518ca8430a39b3042b6292a32b664dedd020d2",
+          "downloaded_at_utc": "2026-12-01T02:28:04.770354+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/raw_data/syllable_dict/LexNorm_syllable(checked).csv",
+          "source_path": "raw_data/ViLexNorm/raw_data/syllable_dict/LexNorm_syllable(checked).csv",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/raw_data/syllable_dict/LexNorm_syllable%28checked%29.csv",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 2405612,
+          "sha256": "5fbdeda2213c30d2f2dd07a52cdc16a6567bc84492e228afd3af1e64f3b5cc8e",
+          "downloaded_at_utc": "2026-12-01T02:28:05.975686+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/raw_data/syllable_dict/LexNorm_syllable.csv",
+          "source_path": "raw_data/ViLexNorm/raw_data/syllable_dict/LexNorm_syllable.csv",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/raw_data/syllable_dict/LexNorm_syllable.csv",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 2399755,
+          "sha256": "6516ce625f1f1ed6c271ce4a693007537e702325e259f574565075f5b1a5c227",
+          "downloaded_at_utc": "2026-12-01T02:28:05.844682+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/raw_data/syllable_dict/LexNorm_syllable.xlsx",
+          "source_path": "raw_data/ViLexNorm/raw_data/syllable_dict/LexNorm_syllable.xlsx",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/raw_data/syllable_dict/LexNorm_syllable.xlsx",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 3227332,
+          "sha256": "b48c893cc75ab529f74ce01176d5045e7ec5b792bffc4f13ba1e4870e8013664",
+          "downloaded_at_utc": "2026-12-01T02:28:06.049683+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/raw_data/test.csv",
+          "source_path": "raw_data/ViLexNorm/raw_data/test.csv",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/raw_data/test.csv",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 149943,
+          "sha256": "a631e9a346e9de6144d87e6388b3a037830b63adf176d2ade187381f07df85bb",
+          "downloaded_at_utc": "2026-12-01T02:28:05.558112+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/raw_data/train.csv",
+          "source_path": "raw_data/ViLexNorm/raw_data/train.csv",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/raw_data/train.csv",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 1164631,
+          "sha256": "616757088b9103d6f39ea2f790e9469bde5c39f13cfcf0f676aaf840916fc8b1",
+          "downloaded_at_utc": "2026-12-01T02:28:06.144683+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/raw_data/word_dict/LexNorm_word(checked).csv",
+          "source_path": "raw_data/ViLexNorm/raw_data/word_dict/LexNorm_word(checked).csv",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/raw_data/word_dict/LexNorm_word%28checked%29.csv",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 2312522,
+          "sha256": "74054c5c3eafd1aa98a9d7eb5410102a34622f7e3aa18ce21ce76c788251e7f7",
+          "downloaded_at_utc": "2026-12-01T02:28:06.892686+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/raw_data/word_dict/LexNorm_word.xlsx",
+          "source_path": "raw_data/ViLexNorm/raw_data/word_dict/LexNorm_word.xlsx",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/raw_data/word_dict/LexNorm_word.xlsx",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 2960323,
+          "sha256": "739af44a61e4e9d2a1ad81868522a9f1c2f1b18dad4b6f14f4da59b659f745c6",
+          "downloaded_at_utc": "2026-12-01T02:28:07.574052+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/test.csv",
+          "source_path": "raw_data/ViLexNorm/test.csv",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/test.csv",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 146335,
+          "sha256": "e9c425568309c68c1384c331403bace6f565534c817e76841cbbc63945181d48",
+          "downloaded_at_utc": "2026-12-01T02:28:07.101652+00:00"
+        },
+        {
+          "path": "data/raw/visolex_resources/raw_data/ViLexNorm/train.csv",
+          "source_path": "raw_data/ViLexNorm/train.csv",
+          "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/train.csv",
+          "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+          "status": "downloaded",
+          "bytes": 1132220,
+          "sha256": "46766346c3858e6e1e17dd2d7d1587061ff5364e3f49279506807811300dbe0c",
+          "downloaded_at_utc": "2026-12-01T02:28:07.584085+00:00"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "name": "uit_vsmec_author_drive",
+      "provider": "google_drive_author_link",
+      "role": "canonical_author_source",
+      "url": "https://drive.google.com/drive/folders/1HooABJyrddVGzll7fgkJ6VzkG_XuWfRu",
+      "revision": "download_snapshot_2026-12-01",
+      "revision_kind": "captured_content_hashes_not_remote_version_id",
+      "files": [
+        {
+          "path": "data/raw/uit_vsmec_author_drive/train_nor_811.xlsx",
+          "source_path": "train_nor_811.xlsx",
+          "url": "https://drive.google.com/drive/folders/1HooABJyrddVGzll7fgkJ6VzkG_XuWfRu",
+          "revision": "download_snapshot_2026-12-01",
+          "status": "downloaded",
+          "sha256": "007cc58aa8cf4c38f2327be9a0c7711f4557d3978e5c88b819cf3b60eb21e0e5",
+          "bytes": 259335,
+          "downloaded_at_utc": "2026-12-01T03:10:49.390850+00:00"
+        },
+        {
+          "path": "data/raw/uit_vsmec_author_drive/valid_nor_811.xlsx",
+          "source_path": "valid_nor_811.xlsx",
+          "url": "https://drive.google.com/drive/folders/1HooABJyrddVGzll7fgkJ6VzkG_XuWfRu",
+          "revision": "download_snapshot_2026-12-01",
+          "status": "downloaded",
+          "sha256": "9b77b226980d0441868906b984023715ae1f0eaae39693065703d2ee639aa932",
+          "bytes": 37978,
+          "downloaded_at_utc": "2026-12-01T03:10:49.391850+00:00"
+        },
+        {
+          "path": "data/raw/uit_vsmec_author_drive/test_nor_811.xlsx",
+          "source_path": "test_nor_811.xlsx",
+          "url": "https://drive.google.com/drive/folders/1HooABJyrddVGzll7fgkJ6VzkG_XuWfRu",
+          "revision": "download_snapshot_2026-12-01",
+          "status": "downloaded",
+          "sha256": "4b105d41420d99b650d8d59ab37e77b0e458bb2417fc331c0fe337c0a2711cbb",
+          "bytes": 37631,
+          "downloaded_at_utc": "2026-12-01T03:10:49.396848+00:00"
+        }
+      ],
+      "status": "downloaded"
+    }
+  ],
+  "scope": "Paper datasets and Vietnamese auxiliary/normalization resources; not every dataset cited in related work"
+}

@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/uit_vsfc_parquet/default/test/0000.parquet",
+  "source_path": "default/test/0000.parquet",
+  "url": "https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback/resolve/2d76906157232f87e9883fa37ebfc91ffdee1f83/default/test/0000.parquet",
+  "revision": "2d76906157232f87e9883fa37ebfc91ffdee1f83",
+  "status": "downloaded",
+  "bytes": 133749,
+  "sha256": "74a223204066690a2d6b6c3dac85178e8acc43b0a7f2b11e25e52d5837911e78",
+  "downloaded_at_utc": "2026-12-01T02:27:45.199222+00:00"
+}

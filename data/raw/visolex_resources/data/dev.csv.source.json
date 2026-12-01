@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/visolex_resources/data/dev.csv",
+  "source_path": "data/dev.csv",
+  "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/data/dev.csv",
+  "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+  "status": "downloaded",
+  "bytes": 627040,
+  "sha256": "6bc0ca3751e92dd487f729fa1e7926605a611755c676b12264d683c3ced28ad9",
+  "downloaded_at_utc": "2026-12-01T02:28:00.578856+00:00"
+}

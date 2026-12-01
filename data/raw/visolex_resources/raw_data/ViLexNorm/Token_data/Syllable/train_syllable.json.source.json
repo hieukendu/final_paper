@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/visolex_resources/raw_data/ViLexNorm/Token_data/Syllable/train_syllable.json",
+  "source_path": "raw_data/ViLexNorm/Token_data/Syllable/train_syllable.json",
+  "url": "https://raw.githubusercontent.com/AnhHoang0529/ViSoLex-Resources/25fa52ff5ae320721eca94984c4aae162e34ee13/raw_data/ViLexNorm/Token_data/Syllable/train_syllable.json",
+  "revision": "25fa52ff5ae320721eca94984c4aae162e34ee13",
+  "status": "downloaded",
+  "bytes": 2066487,
+  "sha256": "1a0d52d510774efeb34c2a4089528a8917bde52de1562ef666f715981edfcd7a",
+  "downloaded_at_utc": "2026-12-01T02:28:03.721205+00:00"
+}
