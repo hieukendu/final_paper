@@ -1,0 +1,39 @@
+\documentclass[11pt]{article}
+\usepackage[review]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{inconsolata}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{multirow}
+\usepackage{url}
+\newcommand{\dataset}{ViPragSent}
+\title{ViPragSent: Multi-Label Vietnamese Pragmatic Sentiment Recognition\\and the Limits of Auxiliary Supervision}
+\author{Anonymous ACL submission}
+\begin{document}
+\maketitle
+\begin{abstract}
+Vietnamese social-media comments can express sentiment through overlapping pragmatic phenomena that are poorly captured by a single polarity label. We introduce \dataset{}, a reannotated corpus of 12,622 comments with six binary pragmatic labels, intended polarity, and dominant emotion. The annotation distinguishes polarity-reversing sarcasm, expectation-based irony, and target-directed mocking while allowing their co-occurrence. We evaluate joint classification, auxiliary sentiment and emotion supervision, and training-only rationale prediction in 66 runs across three seeds. A Vistral-7B classifier with the full objective reaches 71.73 macro-pragmatic F1, compared with 71.08 for the matched classifier without rationale prediction and learned task weighting. The difference is positive in all three seeds, but its exploratory paired bootstrap interval includes zero. Component ablations show mixed effects, and the highest pragmatic score does not coincide with the best calibration or auxiliary-task performance. Positive-class scores further expose persistent difficulty with implicit sentiment, sarcasm, and irony. These findings establish a multi-label evaluation setting and qualify when auxiliary supervision helps Vietnamese pragmatic sentiment recognition.
+\end{abstract}
+
+\input{sections/01_introduction}
+\input{sections/02_related_work}
+\input{sections/03_dataset}
+\input{sections/04_method}
+\input{sections/05_experiments}
+\input{sections/06_results}
+\input{sections/07_conclusion}
+\label{end-main-content}
+
+\section*{Limitations}
+\input{sections/08_limitations}
+\section*{Ethical Considerations}
+\input{sections/09_ethics}
+\bibliography{references}
+\appendix
+\input{sections/10_appendix}
+\end{document}

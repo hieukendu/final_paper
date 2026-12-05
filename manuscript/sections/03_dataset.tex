@@ -1,0 +1,44 @@
+\section{The \dataset{} Corpus}
+\label{sec:data}
+
+\subsection{Source Texts and Annotation Targets}
+
+The corpus contains 8,849 source records from ViGoEmotions and 3,773 from UIT-VSMEC. It is a reannotation of existing texts, not a newly scraped collection. Source-record provenance is retained, but platform, author, and conversation metadata are not consistently available. We therefore make no claim about platform proportions or independence across authors and threads. Original source labels are withheld from annotators and are retained only for checking the source data.
+
+For each text $x$, the target is $(\mathbf{y},p,e)$, where $\mathbf{y}\in\{0,1\}^{6}$ contains the pragmatic labels, $p$ is negative, neutral, or positive intended polarity, and $e$ is one of anger, disgust, enjoyment, fear, sadness, surprise, or other. The pragmatic flags are independent decisions under a shared rubric. Sarcasm is not automatically implicit, irony need not reverse polarity, and mocking can occur without sarcasm. Code-switching is included as a property of sentiment-bearing discourse, rather than as a claim that all mixed-language text is nonliteral.
+
+The rubric defines implicit sentiment as evaluation inferred from a situation or outcome without sufficient direct sentiment expression. Sarcasm requires opposing surface and intended polarities. Irony requires an incongruity with an expectation expressed or recoverable from the text. Idiom/figurative language includes fixed nonliteral expressions, metaphors, and nonliteral comparisons. Code-switching requires a content-bearing English word or phrase mixed into Vietnamese, with fixed exceptions for conventional tokens and technical abbreviations. Mocking requires ridicule of an identifiable person, group, self, or behavior. These are operational definitions for annotation, not universal linguistic equivalences.
+
+\subsection{Annotation and Splitting}
+
+The annotation procedure uses two separate passes and third-party adjudication. A separate 300-comment calibration set precedes the main annotation and is excluded from the benchmark. Annotators can mark a record uncertain or skip it when the text does not support a decision. Missing context is not converted into a negative label. The retained corpus contains complete labels for all eight targets. The protocol requests short human rationales and cue spans for sarcasm and mocking. These human annotation notes are distinct from the machine-generated training rationales used later.
+
+Pre-adjudication agreement is recomputed on the exact 12,622 retained IDs. Cohen's $\kappa$ ranges from 0.649 for implicit sentiment to 0.940 for code-switching (Table~\ref{tab:data}). Intended polarity has $\kappa=0.899$ and dominant emotion $\kappa=0.849$. The variation across labels is informative: code-switching is more directly observable under the fixed token convention, whereas implicit evaluation requires a more interpretive decision. High raw agreement alone would be misleading because each pragmatic label has a large negative class.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+Label & Train+ & Dev+ & Test+ & $\kappa$ \\
+\midrule
+\input{tables/dataset}\\
+\bottomrule
+\end{tabular}
+\caption{Positive-label counts in the 8,412/2,104/2,106 train/dev/test split. Agreement is measured before adjudication over the retained corpus, not after consensus.}
+\label{tab:data}
+\end{table}
+
+The split uses iterative multi-label allocation followed by deterministic size repair, with split seed 20261201. Duplicate groups are kept separate across splits. The final cross-split checks find no exact normalized-text, template, or duplicate-group matches, and no near-duplicate pairs at the implemented similarity threshold of 0.97, including the auxiliary training pool. These checks reduce identifiable textual overlap. They cannot establish author-level or thread-level separation when that metadata is unavailable.
+
+\subsection{Label Imbalance and Co-occurrence}
+
+Of the 12,622 comments, 8,982 (71.2\%) have none of the six pragmatic labels, 2,352 have exactly one, and 1,288 have two or more. Thus, roughly a third of comments with any positive pragmatic annotation have overlapping labels. At test time, individual positive supports range from 110 for irony to 203 for mocking. We retain the all-negative comments to evaluate false positives as well as recognition of selected figurative examples.
+
+Co-occurrence is structured rather than uniform (Figure~\ref{fig:overlap}). Across the corpus, 608 of 783 sarcasm-positive comments also receive mocking, and 425 also receive irony. The reverse conditional proportions differ because mocking has a larger support. This motivates multi-label modeling while preserving distinct evaluation targets. It does not imply that sharing representations must improve every label.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/label_overlap.pdf}
+\caption{Percentage of comments positive for the column label among those positive for the row label, over the full corpus. Conditional proportions are asymmetric. Code-switching has less overlap with the other labels than sarcasm has with irony or mocking.}
+\label{fig:overlap}
+\end{figure}

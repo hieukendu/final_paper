@@ -26,5 +26,15 @@
     "license": "afl-3.0",
     "weights_downloaded": false,
     "url": "https://huggingface.co/Viet-Mistral/Vistral-7B-Chat"
+  },
+  {
+    "model_id": "uitnlp/visobert",
+    "revision": "80164d176be1df83c1c6ded102ae222efa10d6fb",
+    "license": "agpl-3.0",
+    "usage_scope": "research_only",
+    "weights_downloaded": true,
+    "local_path": "result/local_models/uitnlp--visobert",
+    "manifest": "result/local_models/uitnlp--visobert/visobert_manifest.json",
+    "url": "https://huggingface.co/uitnlp/visobert"
   }
 ]

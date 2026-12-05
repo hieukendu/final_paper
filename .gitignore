@@ -1,3 +1,73 @@
-# Local research corpora and human annotation records have source-specific terms.
+# Credentials and local secrets
 .env
+.env.*
+!.env.example
+.secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python and local tooling
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS and editor files
+.DS_Store
+__MACOSX/
+.idea/
+.vscode/
+
+# Local research corpora, raw annotation material and generated experiment state.
+# Keep these out of the public source checkout; tracked legacy files remain
+# tracked until they are intentionally migrated to a release package.
+/data/
+/huh/
+/result/
+/smoke/
+/server_snapshot_no_weights_*/
+/report/
+/annonator/COORDINATOR_ONLY/
+/annonator/scratch/
+/annonator/deliveries/
+
+# Internal server orchestration and local dashboard state
+/experiment_tracker.py
+/dashboard.html
+/codex/*
+/codex/__pycache__/
+/codex/.deps/
+/codex/dispatch_logs/
+
+# LaTeX build products and private author/QA material
+/manuscript/*.aux
+/manuscript/*.bbl
+/manuscript/*.blg
+/manuscript/*.log
+/manuscript/*.out
+/manuscript/*.synctex.gz
+/manuscript/main.pdf
+/manuscript/AUTHOR_NOTES.md
+/manuscript/README.md
+/manuscript/sources/
+/manuscript/evidence/
+/manuscript/qa/
+/manuscript/figures/*.png
+
+# Live monitoring frontend and its serverless proxy
+/progress_dashboard/
+
+# Local archives and generated packages
+*.tar
+*.tar.gz
+*.7z
+*.zip
 

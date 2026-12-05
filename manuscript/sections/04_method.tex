@@ -1,0 +1,28 @@
+\section{Classification with Auxiliary Supervision}
+\label{sec:method}
+
+\subsection{Shared Representations and Task Heads}
+
+A backbone maps each comment to a representation $h(x)$. PhoBERT and XLM-R use the first token representation. The 7B classifiers use an attention-masked mean of final-layer token representations. Six sigmoid heads predict the pragmatic flags. Two softmax heads predict three-way intended polarity and seven-way emotion. All heads are linear projections following dropout. Consequently, the 7B conditions called \texttt{sft} in the experiment configurations are discriminative classifiers on adapted chat backbones, rather than prompted generative classifiers.
+
+The six binary tasks use class-weighted binary cross-entropy. For task $j$, the positive weight is $\min(5,\max(1,\sqrt{n_j^-/n_j^+}))$, computed from observed training labels. Polarity and emotion use cross-entropy. An observation mask excludes unavailable labels, so auxiliary records contribute only to the heads for which they have supervision. Losses are normalized by the number of observed labels for each task within an effective batch. This also keeps their scale consistent under gradient accumulation.
+
+\subsection{Task Weighting and Rationale Prediction}
+
+The full condition learns a scalar $s_j$ for each active classification task. With $L_j$ denoting the masked task loss, the objective is
+\begin{equation}
+\mathcal{L}=\sum_{j\in\mathcal{A}}\left[\tfrac12 e^{-s_j}L_j+\tfrac12 s_j\right]+\beta L_{\mathrm{rat}}.
+\end{equation}
+The implementation applies the regularizer only to observed task labels. Fixed-weight conditions use the sum of active task losses. This is a practical task-balancing objective inspired by uncertainty weighting \citep{kendall2018multitask}, with no claim that its scalar weights yield calibrated predictive probabilities.
+
+The rationale decoder projects $h(x)$ to a 128-dimensional memory vector. A two-layer Transformer decoder with four attention heads and feed-forward dimension 512 predicts the rationale tokens under teacher forcing. Rationales are truncated to 96 tokens, and $\beta=0.1$. The decoder is inactive for classification at inference time. Because it is conditioned on a pooled representation, rather than attending to all encoder token states, its role is auxiliary representation learning.
+
+GPT-4o-mini generates the training rationales using the gold training labels. A review of 421 rationales accepts 400 and rejects 21. The rejected explanations have their rationale loss masked while their human classification labels remain unchanged. The other 7,991 training rationales were not part of this review sample. We therefore do not treat the sample acceptance rate as a guarantee that every retained rationale is correct. No generated test rationale is supplied to the classifiers.
+
+\subsection{Auxiliary Data and Training Conditions}
+
+The auxiliary training pool contains 11,255 UIT-VSFC records, 12,504 AIVIVN records, and 151 UIT-VSMEC records after filtering overlaps with the newly annotated corpus. The small remaining UIT-VSMEC pool is a consequence of substantial source reuse and filtering. These records retain their source sentiment or emotion supervision. They do not receive human pragmatic labels and are not counted as additional \dataset{} gold examples.
+
+Training alternates a main-task batch with an auxiliary batch. Auxiliary steps alternate between the combined polarity pool and the emotion pool. The full PhoBERT condition activates all objectives. Target-only joint training activates the six pragmatic heads without external batches, learned weighting, or rationales. Component ablations remove rationale prediction, emotion, polarity, or learned weighting. The condition named ``no auxiliary'' in the saved matrix removes the external pools and the polarity/emotion heads but retains learned weighting and rationale prediction. It therefore differs from target-only joint training. For emotion- and polarity-head ablations, scheduled auxiliary slots are retained so that dropping one task does not double exposure to the other.
+
+The matched Vistral and Sailor classifier controls use the same target and external auxiliary supervision, but disable learned task weighting and rationale prediction. The full Vistral condition enables both together. This comparison estimates their combined effect within the fixed recipe. It does not isolate a rationale-only effect for the 7B backbone.

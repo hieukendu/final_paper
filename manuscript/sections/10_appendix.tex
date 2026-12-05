@@ -1,0 +1,88 @@
+\section{Annotation Details}
+\label{app:annotation}
+
+The annotation unit is the supplied comment. Annotators use its words, punctuation, emoji, and general linguistic knowledge, without looking up the author, original post, or model predictions. They first identify the sentiment target and intended polarity, then assess the pragmatic flags independently. A comment needing unavailable context can receive an uncertain decision, which is kept distinct from a negative pragmatic label. If several emotions are equally plausible and none dominates, the protocol allows uncertainty rather than forcing a category. The label \emph{other} is an observed class, not a missing-value marker.
+
+For code-switching, conventional tokens such as ``OK'', ``Internet'', technical abbreviations such as ``CPU'' and ``GPU'', and proper names alone do not satisfy the rubric. Content-bearing items such as ``vibe'', ``crush'', or ``deadline'' do. These conventions make the annotation decision reproducible but limit comparability with other code-switching datasets. Mocking requires an identifiable target and is not equivalent to toxicity. Sarcasm-positive comments require a surface-polarity decision and supporting evidence. Neither an emoticon nor exaggerated punctuation alone is sufficient.
+
+The final corpus has 6,009 negative, 2,409 neutral, and 4,204 positive intended-polarity annotations. Its dominant-emotion counts are 1,388 anger, 1,049 disgust, 3,898 enjoyment, 545 fear, 2,389 sadness, 499 surprise, and 2,854 other. The source split boundaries are not adopted as the new train/dev/test boundaries: the reannotated records are allocated under the multi-label split protocol described in Section~\ref{sec:data}. Source labels and the new annotations remain separate targets.
+
+The pre-adjudication nominal Krippendorff's $\alpha$ values are 0.649 (implicit), 0.885 (sarcasm), 0.711 (irony), 0.820 (idiom/figurative), 0.940 (code-switching), 0.832 (mocking), 0.899 (polarity), and 0.849 (emotion). Agreement is computed on the retained corpus. Calibration records and reserve records not retained in that corpus do not contribute to these coefficients.
+
+\section{Training and Evaluation Details}
+\label{app:setup}
+
+The starting checkpoints are PhoBERT-base, XLM-R-large, Vistral-7B-Chat, and Sailor-7B-Chat under their cited releases. The classification heads and, when active, the auxiliary rationale decoder are learned for this study. The model configuration retains the starting revision for each run.
+
+The encoder microbatch sizes are 8 for PhoBERT and 2 for XLM-R, accumulated to effective batch size 32. Each 7B microbatch contains one example, accumulated to 16. Training uses bfloat16 autocasting. QLoRA freezes the quantized base weights and trains the adapters and active task modules. The 7B pooling operation averages non-padding token representations before the heads. Encoder first-token pooling and 7B mean pooling are part of their respective recipes, rather than a controlled pooling comparison.
+
+Each epoch shuffles main-task records using the training seed and epoch index. Auxiliary sampling cycles through the filtered polarity and emotion pools. Missing labels are masked before task-loss calculation. In an ablation with one auxiliary head disabled, its scheduled batch slot remains in the sequence and contributes no loss to that head. Development macro-pragmatic F1 selects the checkpoint. For threshold ties, the implementation prefers a threshold closer to 0.5, then the smaller threshold. Both the selected checkpoint and thresholds are fixed before test evaluation.
+
+External polarity supervision comes from UIT-VSFC \citep{nguyen2018vsfc} and an AIVIVN competition archive \citep{aivivnarchive}. UIT-VSMEC supplies external emotion supervision \citep{ho2019emotion}. UIT-VSFC and UIT-VSMEC evaluation uses their cleaned test partitions. AIVIVN evaluation uses a cleaned internal holdout of labeled competition-training records: there is no claim to official competition-test labels. Its binary evaluation compares the positive and negative class probabilities, excluding the neutral output. The other holdouts use class-macro F1 over their registered class inventories.
+
+The hard-label control uses an independent teacher prediction for each main training record, without supplying that record's gold labels or demonstrations. Only the six pragmatic targets are replaced. Human intended-polarity and emotion labels remain available, and no rationale prediction objective is used. By contrast, the full condition's training rationale generator does receive the human training labels. These are different uses of teacher information, which is why their comparison cannot cleanly attribute the difference to the presence of explanatory text.
+
+The rationale sample review masks 21 explanations and leaves 8,391 active explanation targets. Classification labels remain active on the affected examples. Loss masking occurs independently for each classification task and for rationale prediction. The rationale decoder uses the backbone tokenizer and a maximum length of 96 tokens, with hidden dimension 128, two layers, four attention heads, feed-forward dimension 512, and dropout 0.1. It receives a projected pooled representation as its memory and is not used when classifying test text.
+
+The API classifier requests a JSON object containing the six binary pragmatic fields, three-way intended polarity, and seven-way emotion, without explanations. It uses temperature 0, top-$p=1$, and a 250-token output limit. A schema-recovery path constrains malformed responses to the registered field values. Demonstrations are chosen from a deterministic hash ordering of training IDs, first taking distinct examples positive for each pragmatic label, then filling to eight. The prompt is fixed for test use. These design choices are part of the reference condition and do not measure the best attainable API performance.
+
+\section{Single-Task and Positive-Class Results}
+\label{app:single}
+
+Table~\ref{tab:single-detail} compares each single-task model with the corresponding head of the joint models. Table~\ref{tab:positive-detail} reports positive-class scores, which are more sensitive to recognition of the uncommon phenomena than an average that also includes the negative class. Table~\ref{tab:budget-detail} gives the exact amount of remaining pragmatic supervision in the targeted budget conditions.
+
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{lrrr}
+\toprule
+Phenomenon & Single-task PhoBERT & Target-only joint & Full PhoBERT \\
+\midrule
+\input{tables/single_task}\\
+\bottomrule
+\end{tabular}
+\caption{Head-matched comparisons, mean $\pm$ SD across three seeds. Each single-task model is evaluated only on its own binary head. Its reported score is not a six-head macro average.}
+\label{tab:single-detail}
+\end{table*}
+
+\begin{table*}[t]
+\centering\footnotesize
+\begin{tabular}{lrrrrrr}
+\toprule
+System & Implicit & Sarcasm & Irony & Idiom & Code-switch & Mocking \\
+\midrule
+\input{tables/positive_f1}\\
+\bottomrule
+\end{tabular}
+\caption{Positive-class F1, mean $\pm$ SD across three seeds. This complements binary macro-F1 rather than replacing the primary metric.}
+\label{tab:positive-detail}
+\end{table*}
+
+\begin{table}[t]
+\centering\footnotesize
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+\shortstack{Sarcasm+\\budget} & \shortstack{Labeled\\rows} & Target-only & Full \\
+\midrule
+\input{tables/budget}\\
+\bottomrule
+\end{tabular}
+\caption{Targeted label-budget experiments. Withheld sarcasm-positive records lose all six pragmatic labels and rationale supervision. Their polarity/emotion labels remain available in full training.}
+\label{tab:budget-detail}
+\end{table}
+
+\section{Exploratory Paired Intervals}
+\label{app:bootstrap}
+
+The bootstrap samples test IDs with replacement and samples three matched training-seed indices with replacement. A shared ID sample is used for all six labels and all seed pairs within a replicate. For each sampled seed pair, the score is recomputed from its binary confusion counts under the already fixed thresholds. The replicate difference averages the selected seed-pair differences. The 2.5th and 97.5th percentiles form the interval. There are 5,000 replicates with random seed 20261204. Resampling uses comments as units, with no assumption of known thread clusters. It therefore cannot account for unavailable conversation-level dependence.
+
+\begin{table}[t]
+\centering\footnotesize
+\begin{tabular}{@{}p{0.45\columnwidth}rr@{}}
+\toprule
+Comparison & Difference & 95\% interval \\
+\midrule
+\input{tables/bootstrap}\\
+\bottomrule
+\end{tabular}
+\caption{Exploratory paired differences in F1 points (first minus second). Unqualified ``full'' refers to PhoBERT, except in the two budget rows. Intervals are unadjusted for multiple comparisons and do not justify confirmatory significance claims.}
+\end{table}

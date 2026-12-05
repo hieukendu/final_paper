@@ -20,9 +20,13 @@ Gán 0 cho cảm xúc/phán xét trực tiếp như “tôi thích”, “rất 
 
 Giữ phạm vi của Appendix B: surface-positive/intended-negative hoặc surface-negative/intended-positive. Phải có căn cứ trong chính câu để thấy không dùng lời khen/chê theo nghĩa thường. `surface_polarity` và rationale bắt buộc khi gán 1.
 
-`=))`, viết hoa, dấu chấm than, tiếng lóng hoặc cường điệu **không đủ một mình**. “Thi đậu rồi, vui quá =))” có thể hoàn toàn tích cực. “Mạng nhanh ghê, gửi một ảnh hết nửa giờ” chứa đối lập giữa lời khen và tình huống nên gán sarcasm=1, intended negative.
+Cập nhật vận hành (v1.1): Cần nhận diện đầy đủ các dạng mỉa mai/nói ngược phổ biến trên mạng xã hội Việt Nam có đảo cực bề mặt–ý định:
+- **Khen ngược / giả vờ đồng tình hoặc ngưỡng mộ** (`surface_polarity=positive`, `polarity_intended=negative`): dùng từ ngữ khen ngợi, chúc mừng, tán thưởng, kính trọng giả tạo hoặc khẳng định "chuẩn/hợp lý/tất nhiên/giỏi/ngoan/tuyệt vời" để mỉa mai, **kể cả khi trong câu có kèm theo vế giải thích thực tế trái ngược hoặc chê bai đi kèm** (ví dụ: *"Mạng nhanh ghê, gửi một ảnh hết nửa giờ"*, *"Mở mồm ra nói hay như sách giáo khoa, hành động thì..."*, *"Cháu nó ở nhà ngoan lắm 😂 thế k nghĩ nta mất vc à"*).
+- **Nói ngược thân mật / tự trào đảo cực** (`surface_polarity=negative`, `polarity_intended=positive`): dùng từ ngữ chê trách/giả vờ trách móc để khen ngợi hoặc thể hiện sự yêu thích thân mật.
 
-Không gộp mọi lời châm chọc vào sarcasm: lời chê trực tiếp có thể mocking=1, sarcasm=0. Đây là phạm vi hẹp để sát paper, không tuyên bố bao quát mọi định nghĩa sarcasm trong văn học.
+`=))`, viết hoa, dấu chấm than, tiếng lóng hoặc cường điệu **không đủ một mình**. “Thi đậu rồi, vui quá =))” có thể hoàn toàn tích cực.
+
+Không gộp mọi lời châm chọc vào sarcasm: lời chê trực tiếp thuần túy (không có lớp vỏ khen/đồng tình hay đảo cực bề mặt) vẫn là `mocking=1, sarcasm=0`. Đây là quy ước vận hành để hai người thực hiện thống nhất theo định nghĩa polarity-flip của paper.
 
 ## 3. Irony
 
