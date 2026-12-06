@@ -68,7 +68,6 @@ config và hash. Có đủ như vậy thì script sinh bảng chạy thẳng đ�
 
 | Việc | Ai làm |
 |---|---|
-| Bỏ `started_at`, `submitted_at` khỏi bản phát hành, hoặc ghi rõ đây không phải thời điểm làm | Nhóm viết |
 | Thêm một dòng mô tả cách viết rationale vào README của phiếu A/B | Nhóm xác nhận, nhóm viết ghi vào |
 | Chốt một nguồn sự thật cho H6 (BENCHMARK_GAP ghi còn 684 ID vướng `requires_context`, NONSERVER_FIXES ghi 0), rồi loại BENCHMARK_GAP (tài liệu nội bộ) khỏi supplement | Nhóm quyết |
 | Điền bảng AI và nhân sự trong PROVENANCE | Nhóm cung cấp |
