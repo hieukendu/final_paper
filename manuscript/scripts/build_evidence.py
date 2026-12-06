@@ -80,6 +80,10 @@ for p in sorted(RUNS.rglob('test_metrics.json')):
     provenance.append({'run_id':c['run_id'],'prediction_sha256':sha(d/'test_predictions.json'),
                        'metrics_sha256':sha(p),'config_sha256':sha(d/'config.json'),
                        'freeze_sha256':sha(d/'freeze.json'),'training_provenance':read(d/'provenance.json')})
+# Anonymize machine names for review: hosts become node-1..N in sorted order (same mapping as huh/public_release).
+hosts=sorted({x['training_provenance']['host'] for x in provenance if x['training_provenance'].get('host')})
+for x in provenance:
+    if x['training_provenance'].get('host'):x['training_provenance']['host']=f"node-{hosts.index(x['training_provenance']['host'])+1}"
 write('run_evidence.json',records);write('source_hashes.json',provenance)
 aggregate={}
 for key,rs in groups.items():

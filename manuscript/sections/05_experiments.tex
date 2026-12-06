@@ -1,10 +1,11 @@
 \section{Experimental Setup}
+\label{sec:setup}
 
 \paragraph{Run matrix.}
 We evaluate 22 conditions with seeds 17, 29, and 43, yielding 66 training runs. PhoBERT accounts for six single-task conditions, target-only joint training, the full condition, six ablations/controls, and four label-budget conditions. XLM-R has one auxiliary-matched condition, and the 7B group contains Sailor, Vistral, and full Vistral. All runs use the same 2,106 test IDs. Model selection and binary thresholds use development data. Test labels are used for evaluation and the subsequent analyses reported here.
 
 \paragraph{Optimization.}
-PhoBERT and XLM-R use backbone learning rate $2\times10^{-5}$, task-head learning rate $10^{-4}$, effective batch size 32, a maximum of 20 epochs, and early-stopping patience 3. The 7B models use NF4 quantization with double quantization and QLoRA \citep{dettmers2023qlora}, rank 16, scaling 32, and adapter dropout 0.05 on query, key, value, and output projections. They use learning rate $10^{-4}$, effective batch size 16, and three epochs. All conditions use AdamW, weight decay 0.01, 6\% linear warmup, gradient clipping at 1.0, classifier dropout 0.1, and maximum input length 128. PhoBERT receives word sequences obtained from VnCoreNLP segmentation \citep{vu-etal-2018-vncorenlp}, with the stored tabular output converted to words before tokenization. Other backbones receive unsegmented text. Appendix~\ref{app:setup} supplies the remaining settings.
+PhoBERT and XLM-R use backbone learning rate $2\times10^{-5}$, task-head learning rate $10^{-4}$, effective batch size 32, a maximum of 20 epochs, and early-stopping patience 3. The 7B models use NF4 quantization with double quantization and QLoRA \citep{dettmers2023qlora}, rank 16, scaling 32, and adapter dropout 0.05 on query, key, value, and output projections. They use learning rate $10^{-4}$, effective batch size 16, and three epochs. All conditions use AdamW, weight decay 0.01, 6\% linear warmup, gradient clipping at 1.0, classifier dropout 0.1, and maximum input length 128. PhoBERT receives word sequences obtained from VnCoreNLP segmentation \citep{vu-etal-2018-vncorenlp}, with the stored tabular output converted to words before tokenization. Other backbones receive unsegmented text. Appendix~\ref{app:setup} supplies the remaining settings. Only full PhoBERT informed the shared settings, so comparisons are recipe-controlled rather than equally tuned.
 
 \paragraph{Reference prompting.}
 GPT-4o-mini-2024-07-18 predicts the eight labels with temperature 0 in zero- and eight-shot conditions. The eight demonstrations are selected deterministically from training data, covering positive pragmatic labels before filling the remaining slots. The prompt requests hard labels without explanations. These are single fixed-prompt evaluations, not three-seed training results. ECE is not computed from hard API labels. We do not treat this prompt as an optimized upper bound for proprietary models.
@@ -13,7 +14,7 @@ GPT-4o-mini-2024-07-18 predicts the eight labels with temperature 0 in zero- and
 The conditions named \texttt{full\_64} and \texttt{full\_256} retain 64 or 256 sarcasm-positive training records with pragmatic supervision. For the remaining sarcasm-positive records, \emph{all six} pragmatic labels and the rationale loss are masked. All sarcasm-negative records remain pragmatically labeled. This leaves 7,954 and 8,146 labeled main-task records, respectively. The full conditions also retain polarity/emotion supervision. These are targeted scarcity tests, not experiments trained on only 64 or 256 comments, and they do not estimate a general few-shot learning curve.
 
 \paragraph{Metrics and uncertainty.}
-For pragmatic head $j$, binary macro-F1 averages the F1 scores of its positive and negative classes. The primary score is the mean of those six values:
+For pragmatic head $j$, binary macro-F1 averages the F1 scores of its positive and negative classes. The primary score, macro-pragmatic F1, is the mean of those six values, not a positive-class average:
 \begin{equation}
 F_{\mathrm{prag}}=\frac16\sum_{j=1}^{6}\frac{F_{1,j}^{+}+F_{1,j}^{-}}{2}.
 \end{equation}

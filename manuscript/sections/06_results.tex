@@ -10,17 +10,17 @@ System & Macro-pragmatic F1 & Polarity F1 & Emotion F1 & ECE $\downarrow$ \\
 \midrule
 \input{tables/systems}\\
 \midrule
-GPT-4o-mini zero-shot & 59.44 & 71.50 & 58.42 & -- \\
-GPT-4o-mini eight-shot & 57.94 & 74.39 & 61.35 & -- \\
+GPT-4o-mini zero-shot & 59.44 & 71.50 & 58.42 & n/a \\
+GPT-4o-mini eight-shot & 57.94 & 74.39 & 61.35 & n/a \\
 \bottomrule
 \end{tabular}
-\caption{Test performance. F1 uses the 0--100 scale; trained systems report mean $\pm$ sample SD across three seeds. ECE is the mean on the 0--1 scale. The 7B classifier controls also use external polarity/emotion batches. API rows have one fixed prompt each, so no training-seed SD is assigned.}
+\caption{Test performance. F1 uses a scale from 0 to 100 and intended-polarity ECE a scale from 0 to 1; trained systems report mean $\pm$ sample SD across three seeds. The 7B classifier controls also use external polarity/emotion batches. API rows have one fixed prompt each, so no training-seed SD is assigned, and hard API labels give no ECE.}
 \label{tab:systems}
 \end{table*}
 
-Full Vistral attains the highest mean macro-pragmatic F1 among the six-head systems at 71.73 (Table~\ref{tab:systems}). The matched Vistral classifier reaches 71.08, XLM-R 69.68, and the Sailor classifier 68.60. PhoBERT full and target-only joint training are close at 68.00 and 67.81. Across the same training seeds, full Vistral exceeds its matched classifier by 0.57, 0.25, and 1.13 points. The positive direction is consistent in these three runs, but the hierarchical bootstrap interval for the mean difference is $[-0.38,1.73]$ points. The observed ranking therefore supports a modest mean gain, without establishing reliable superiority under further sampling or training runs.
+Full Vistral attains the highest mean macro-pragmatic F1 among the six-head systems at 71.73 (Table~\ref{tab:systems}). The matched Vistral classifier reaches 71.08, XLM-R 69.68, and the Sailor classifier 68.60. PhoBERT full and target-only joint training are close at 68.00 and 67.81. Across the same training seeds, full Vistral exceeds its matched classifier by 0.57, 0.25, and 1.13 points. The positive direction is consistent in these three runs, but the hierarchical bootstrap interval for the mean difference is $[-0.38,1.73]$ points. The observed ranking therefore supports a modest mean gain, without establishing reliable superiority under further sampling or training runs. As Section~\ref{sec:conditions} notes, this contrast changes rationale prediction and task weighting together and does not separate their contributions.
 
-Per-phenomenon scores vary substantially (Table~\ref{tab:heads}). Full Vistral improves over its matched classifier on five heads, with the largest increase on sarcasm, from 65.22 to 66.88. Mocking decreases from 70.98 to 70.49. XLM-R has the highest code-switching score among these joint systems at 87.38, exceeding full Vistral's 85.24. Thus, a higher overall mean does not correspond to uniformly better pragmatic recognition, and the 7B backbone does not dominate every label.
+Per-phenomenon scores vary substantially (Table~\ref{tab:heads}). Full Vistral has higher mean scores than its matched classifier on five heads, with the largest increase on sarcasm, from 65.22 to 66.88. Mocking decreases from 70.98 to 70.49. XLM-R has the highest code-switching score among these joint systems at 87.38, exceeding full Vistral's 85.24. Thus, a higher overall mean does not correspond to uniformly better pragmatic recognition, and the 7B backbone does not dominate every label.
 
 \begin{table*}[t]
 \centering\small
@@ -31,7 +31,7 @@ System & Implicit & Sarcasm & Irony & Idiom & Code-switch & Mocking \\
 \input{tables/per_head}\\
 \bottomrule
 \end{tabular}
-\caption{Mean binary macro-F1 by phenomenon. The idiom label includes other figurative language under the corpus rubric. These are six distinct detection tasks, not mutually exclusive sentiment classes.}
+\caption{Mean binary macro-F1 by phenomenon over three seeds; Table~\ref{tab:heads-sd} adds sample SDs. The idiom label includes other figurative language under the corpus rubric. These are six distinct detection tasks, not mutually exclusive sentiment classes.}
 \label{tab:heads}
 \end{table*}
 
@@ -74,7 +74,7 @@ System & UIT-VSFC & UIT-VSMEC & AIVIVN internal \\
 \input{tables/retention}\\
 \bottomrule
 \end{tabular}
-\caption{Auxiliary-holdout macro-F1, mean $\pm$ SD over three seeds. This evaluation covers six conditions (18 runs), with three corpora per run: 54 tasks. Holdout sizes are 3,160, 691, and 1,629. AIVIVN uses an internal labeled holdout rather than official competition-test gold.}
+\caption{Auxiliary-holdout macro-F1, mean $\pm$ SD over three seeds, for all six evaluated conditions (18 runs and 54 run-corpus evaluations). Holdout sizes are 3,160, 691, and 1,629. AIVIVN uses an internal labeled holdout rather than official competition-test gold.}
 \label{tab:retention}
 \end{table*}
 
@@ -93,9 +93,9 @@ In the targeted label-budget tests, full training achieves 66.48 versus 65.83 fo
 
 \subsection{Calibration and Auxiliary Holdouts}
 
-The full Vistral objective improves pragmatic F1 without improving intended-polarity calibration: ECE rises from 0.0866 to 0.0901. Full PhoBERT has ECE 0.1096, and its no-rationale ablation has 0.1258. These comparisons show that the calibration response depends on the backbone and comparator. Learned task weighting does not itself guarantee better calibrated probabilities.
+Full Vistral has a higher mean intended-polarity ECE than the matched classifier (0.0901 versus 0.0866), but seed-level values overlap (0.0844, 0.0962, 0.0898 versus 0.0888, 0.0943, 0.0766 for seeds 17, 29, 43), and seed 17 reverses the order. We do not read this difference as a stable change in calibration. Full PhoBERT has ECE 0.1096 (SD 0.0301) and its no-rationale ablation 0.1258 (SD 0.0188). Learned task weighting does not itself guarantee better calibrated probabilities.
 
-Table~\ref{tab:retention} reports the trained sentiment and emotion heads on their separate holdouts. Full Vistral scores 81.35 on UIT-VSFC, 51.15 on UIT-VSMEC, and 89.47 on AIVIVN. The matched classifier scores 81.61, 52.31, and 89.87, respectively. The full objective therefore trades a higher mean pragmatic score for small reductions on all three auxiliary datasets. Since both systems already use the auxiliary training data, these results compare two adapted classifiers. They do not establish preservation relative to pre-adaptation models or single-task sentiment baselines.
+Table~\ref{tab:retention} reports the trained sentiment and emotion heads on their separate holdouts. Full Vistral scores 81.35 on UIT-VSFC, 51.15 on UIT-VSMEC, and 89.47 on AIVIVN. The matched classifier scores 81.61, 52.31, and 89.87, respectively. Full Vistral thus has a higher observed mean pragmatic score alongside lower mean scores on all three auxiliary holdouts. Since both systems already use the auxiliary training data, these results compare two adapted classifiers. They do not establish preservation relative to pre-adaptation models or single-task sentiment baselines.
 
 \subsection{Qualitative Patterns}
 

@@ -2,22 +2,24 @@
 \usepackage[review]{acl}
 \usepackage{times}
 \usepackage{latexsym}
-\usepackage[T1]{fontenc}
+\usepackage[T5,T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{microtype}
 \usepackage{inconsolata}
 \usepackage{graphicx}
 \usepackage{booktabs}
+\usepackage{array}
 \usepackage{amsmath,amssymb}
 \usepackage{multirow}
 \usepackage{url}
 \newcommand{\dataset}{ViPragSent}
+\newcommand{\vi}[1]{{\fontencoding{T5}\selectfont #1}}% Vietnamese examples (vntex T5 encoding)
 \title{ViPragSent: Multi-Label Vietnamese Pragmatic Sentiment Recognition\\and the Limits of Auxiliary Supervision}
 \author{Anonymous ACL submission}
 \begin{document}
 \maketitle
 \begin{abstract}
-Vietnamese social-media comments can express sentiment through overlapping pragmatic phenomena that are poorly captured by a single polarity label. We introduce \dataset{}, a reannotated corpus of 12,622 comments with six binary pragmatic labels, intended polarity, and dominant emotion. The annotation distinguishes polarity-reversing sarcasm, expectation-based irony, and target-directed mocking while allowing their co-occurrence. We evaluate joint classification, auxiliary sentiment and emotion supervision, and training-only rationale prediction in 66 runs across three seeds. A Vistral-7B classifier with the full objective reaches 71.73 macro-pragmatic F1, compared with 71.08 for the matched classifier without rationale prediction and learned task weighting. The difference is positive in all three seeds, but its exploratory paired bootstrap interval includes zero. Component ablations show mixed effects, and the highest pragmatic score does not coincide with the best calibration or auxiliary-task performance. Positive-class scores further expose persistent difficulty with implicit sentiment, sarcasm, and irony. These findings establish a multi-label evaluation setting and qualify when auxiliary supervision helps Vietnamese pragmatic sentiment recognition.
+Vietnamese social-media comments can express sentiment through overlapping pragmatic phenomena that are poorly captured by a single polarity label. We introduce \dataset{}, a reannotated corpus of 12,622 comments with six binary pragmatic labels, intended polarity, and dominant emotion. The annotation distinguishes polarity-reversing sarcasm, expectation-based irony, and target-directed mocking while allowing their co-occurrence. We evaluate joint classification, auxiliary sentiment and emotion supervision, and training-only rationale prediction in 66 runs across three seeds. A Vistral-7B classifier with the full objective reaches 71.73 macro-pragmatic F1 (the mean of six binary macro-F1 scores), compared with 71.08 for the matched classifier without rationale prediction and learned task weighting. The difference is positive in all three seeds, but its exploratory paired bootstrap interval includes zero. Component ablations show mixed effects, and the highest pragmatic score does not coincide with the best calibration or auxiliary-task performance. Positive-class scores further expose persistent difficulty with implicit sentiment, sarcasm, and irony. These findings introduce a multi-label evaluation setting and document small, task-dependent trade-offs from auxiliary supervision under the tested training recipes.
 \end{abstract}
 
 \input{sections/01_introduction}

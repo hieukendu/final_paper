@@ -9,12 +9,60 @@ The final corpus has 6,009 negative, 2,409 neutral, and 4,204 positive intended-
 
 The pre-adjudication nominal Krippendorff's $\alpha$ values are 0.649 (implicit), 0.885 (sarcasm), 0.711 (irony), 0.820 (idiom/figurative), 0.940 (code-switching), 0.832 (mocking), 0.899 (polarity), and 0.849 (emotion). Agreement is computed on the retained corpus. Calibration records and reserve records not retained in that corpus do not contribute to these coefficients.
 
+% GATE: paragraphs below rest on annotation records under review (ke-hoach-polish.md, section 1, I1 and I3). Revise or remove if that review changes them.
+\paragraph{Annotation flow.}
+The annotation packets contained 14,705 records: the 300 calibration records, 12,622 pilot and main records, and 1,783 reserve records. Both annotators returned a decision for every record. Annotator A marked 1,407 records and annotator B 1,313 records as uncertain, almost always for intended polarity or emotion. Adjudication produced 20,337 field-level decisions on 5,039 records. Among them, 1,783 pilot or main records required context that the text did not supply and were excluded. Each was replaced by one reserve record that had passed through both annotation passes and adjudication, giving 12,622 records (10,839 pilot or main and 1,783 reserve).
+
+\paragraph{Effect of reserve replacement.}
+The reserve records contain almost no sarcasm, irony, or idiom positives (Table~\ref{tab:flow}), and we have not established why. They make up 14.1\% of the corpus and 299 of the 2,106 test records, so replacement lowers the prevalence of these labels. It raises $\kappa$ by 0.001 to 0.011 on the pragmatic labels and lowers emotion $\kappa$ by 0.003, which suggests that self-contained replacement texts are slightly easier to agree on. Calibration agreement is much lower, notably for implicit sentiment (0.312), and preceded the reconciliation of rubric boundaries.
+
+\begin{table}[t]
+\centering\footnotesize
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Cohen's $\kappa$} & \multicolumn{2}{c}{Positive \%} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-6}
+Label & Cal. & P+M & Final & P+M & Res. \\
+\midrule
+\input{tables/annotation_flow}\\
+\bottomrule
+\end{tabular}
+\caption{Agreement and prevalence by annotation stage. Cal.: calibration (274 complete pairs); P+M: retained pilot and main records (10,839); Final: retained corpus (12,622); Res.: reserve replacements (1,783).}
+\label{tab:flow}
+\end{table}
+
+\paragraph{Non-blind re-annotation of 600 records.}
+We drew 100 records from each of six strata: sarcasm-positive, irony-positive, implicit-positive, idiom-positive, code-switching or mocking boundary cases, and all-negative. Two further annotators labeled all eight targets, and a third resolved their 336 field-level disagreements. Between the two annotators, $\kappa$ ranges from 0.648 (implicit) to 0.958 (code-switching). The adjudicated result differs from the frozen labels in 101 of 4,800 field values on 97 records. Implicit sentiment accounts for 31 differences, and 8 of the 100 all-negative records receive at least one pragmatic label. The working sheets initially showed the sampling stratum to the two annotators and the frozen labels to the adjudicator; these columns were removed afterwards. The check is therefore not blind and may overstate agreement with the frozen labels, so we do not treat it as independent validation. A written rule for keeping the frozen labels was applied to these results, but we cannot document when it was fixed and do not describe it as preregistered.
+
+\paragraph{Contrastive examples.}
+Table~\ref{tab:contrast} illustrates the label boundaries. ViGoEmotions texts are described rather than quoted because its terms restrict redistribution.
+
+\begin{table*}[t]
+\centering\footnotesize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.16\textwidth}>{\raggedright\arraybackslash}p{0.48\textwidth}>{\raggedright\arraybackslash}p{0.28\textwidth}@{}}
+\toprule
+Boundary & Example (source) & Decision \\
+\midrule
+Sarcasm without mocking & \vi{Mạng nhà mạng nay nhanh ghê, tải cái ảnh hết đúng hai mươi phút.} ``The network is so fast today, one photo took a full twenty minutes.'' (constructed) & Sarcasm 1, mocking 0: praise contradicts the outcome; the target is a service, not a ridiculed person. \\
+Mocking without sarcasm & Calls an administrator crazy for admiring a ``brainless'' style, with an English word and laughing emoticons. (ViGoEmotions, described) & Mocking 1, sarcasm 0, code-switch 1: open ridicule with no positive surface. \\
+Irony without reversal & Thanks a driver, then notes that pressing the accelerator harder could have brought legal trouble for helping, and calls this unfair. (ViGoEmotions, described) & Irony 1, sarcasm 0: help is expected to be rewarded; the surface polarity is not reversed. \\
+Implicit sentiment & Says the writer will drop a series if a character dies, with no evaluative word. (ViGoEmotions, described) & Implicit 1: the negative stance follows from the stated action. \\
+Explicit, not irony & \vi{sợ đến lúc đó muốn lấy vợ phải sang nước khác nhập khẩu về quá} ``Afraid that by then getting married will mean importing a wife from abroad.'' (UIT-VSMEC) & Implicit 0: ``afraid'' states the emotion; irony 0: exaggeration without an expectation reversal. \\
+Code-switching & \vi{ở free được lun hả} ``Wait, you can stay for free?'' (UIT-VSMEC, emoji omitted) & Code-switch 1: ``free'' is a content-bearing English word. \\
+Conventional tokens & \vi{Ok mình vừa đăng lại lên Facebook qua WiFi công ty rồi.} ``Ok, I just reposted it on Facebook over the office WiFi.'' (constructed) & Code-switch 0: ``Ok'', platform names, and ``WiFi'' are fixed exceptions. \\
+Idiom & \vi{bài hát đầu tiên của phim là gì nhỉ quên mất rồi . bạn nào thông não cho mình phát} ``What was the film's first song again? Someone `unblock my brain' for me.'' (UIT-VSMEC) & Idiom 1: \vi{thông não} (`unblock the brain', enlighten) is a nonliteral colloquial expression. \\
+\bottomrule
+\end{tabular}
+\caption{Contrastive boundary examples with the corpus decisions. Constructed examples illustrate the rubric and are not corpus records.}
+\label{tab:contrast}
+\end{table*}
+
 \section{Training and Evaluation Details}
 \label{app:setup}
 
 The starting checkpoints are PhoBERT-base, XLM-R-large, Vistral-7B-Chat, and Sailor-7B-Chat under their cited releases. The classification heads and, when active, the auxiliary rationale decoder are learned for this study. The model configuration retains the starting revision for each run.
 
-The encoder microbatch sizes are 8 for PhoBERT and 2 for XLM-R, accumulated to effective batch size 32. Each 7B microbatch contains one example, accumulated to 16. Training uses bfloat16 autocasting. QLoRA freezes the quantized base weights and trains the adapters and active task modules. The 7B pooling operation averages non-padding token representations before the heads. Encoder first-token pooling and 7B mean pooling are part of their respective recipes, rather than a controlled pooling comparison.
+The shared encoder optimization settings listed in Section~\ref{sec:setup} were selected by a development-set search for the full PhoBERT condition. The target-only, single-task, ablation, label-budget, and XLM-R conditions reuse them without separate searches, and the three 7B conditions share one fixed QLoRA configuration. Checkpoints and thresholds are still selected on development data for every run. The encoder microbatch sizes are 8 for PhoBERT and 2 for XLM-R, accumulated to effective batch size 32. Each 7B microbatch contains one example, accumulated to 16. Training uses bfloat16 autocasting. QLoRA freezes the quantized base weights and trains the adapters and active task modules. The 7B pooling operation averages non-padding token representations before the heads. Encoder first-token pooling and 7B mean pooling are part of their respective recipes, rather than a controlled pooling comparison.
 
 Each epoch shuffles main-task records using the training seed and epoch index. Auxiliary sampling cycles through the filtered polarity and emotion pools. Missing labels are masked before task-loss calculation. In an ablation with one auxiliary head disabled, its scheduled batch slot remains in the sequence and contributes no loss to that head. Development macro-pragmatic F1 selects the checkpoint. For threshold ties, the implementation prefers a threshold closer to 0.5, then the smaller threshold. Both the selected checkpoint and thresholds are fixed before test evaluation.
 
@@ -22,14 +70,17 @@ External polarity supervision comes from UIT-VSFC \citep{nguyen2018vsfc} and an 
 
 The hard-label control uses an independent teacher prediction for each main training record, without supplying that record's gold labels or demonstrations. Only the six pragmatic targets are replaced. Human intended-polarity and emotion labels remain available, and no rationale prediction objective is used. By contrast, the full condition's training rationale generator does receive the human training labels. These are different uses of teacher information, which is why their comparison cannot cleanly attribute the difference to the presence of explanatory text.
 
-The rationale sample review masks 21 explanations and leaves 8,391 active explanation targets. Classification labels remain active on the affected examples. Loss masking occurs independently for each classification task and for rationale prediction. The rationale decoder uses the backbone tokenizer and a maximum length of 96 tokens, with hidden dimension 128, two layers, four attention heads, feed-forward dimension 512, and dropout 0.1. It receives a projected pooled representation as its memory and is not used when classifying test text.
+The rationale sample review masks 21 explanations and leaves 8,391 active explanation targets. A second sample of 300 previously unreviewed training rationales, stratified by source and by whether any pragmatic label is positive, was reviewed after the training targets were fixed. It accepts 286 and rejects 14 and does not change the training targets. Classification labels remain active on the affected examples. Loss masking occurs independently for each classification task and for rationale prediction. The rationale decoder uses the backbone tokenizer and a maximum length of 96 tokens, with hidden dimension 128, two layers, four attention heads, feed-forward dimension 512, and dropout 0.1. It receives a projected pooled representation as its memory and is not used when classifying test text.
 
 The API classifier requests a JSON object containing the six binary pragmatic fields, three-way intended polarity, and seven-way emotion, without explanations. It uses temperature 0, top-$p=1$, and a 250-token output limit. A schema-recovery path constrains malformed responses to the registered field values. Demonstrations are chosen from a deterministic hash ordering of training IDs, first taking distinct examples positive for each pragmatic label, then filling to eight. The prompt is fixed for test use. These design choices are part of the reference condition and do not measure the best attainable API performance.
+
+\paragraph{Compute.}
+The 66 training runs took 103.24 hours of wall-clock time in total: 14.54 for the 54 PhoBERT runs, 9.36 for the three XLM-R runs, and 79.33 for the nine QLoRA runs. These are elapsed times per run, not measured GPU utilization. Runs were distributed over five machines, each with one NVIDIA RTX PRO 6000 Blackwell Max-Q GPU reporting 24,448 MiB of memory, using PyTorch 2.11.0 with CUDA 12.8. The zero-shot and eight-shot API evaluations used 363,352 and 1,862,716 tokens, respectively (prompt plus completion). Token usage for teacher generation was not aggregated and is not reported.
 
 \section{Single-Task and Positive-Class Results}
 \label{app:single}
 
-Table~\ref{tab:single-detail} compares each single-task model with the corresponding head of the joint models. Table~\ref{tab:positive-detail} reports positive-class scores, which are more sensitive to recognition of the uncommon phenomena than an average that also includes the negative class. Table~\ref{tab:budget-detail} gives the exact amount of remaining pragmatic supervision in the targeted budget conditions.
+Table~\ref{tab:single-detail} compares each single-task model with the corresponding head of the joint models. Table~\ref{tab:heads-sd} repeats the per-phenomenon binary macro-F1 of Table~\ref{tab:heads} with seed SDs. Table~\ref{tab:positive-detail} reports positive-class scores, which are more sensitive to recognition of the uncommon phenomena than an average that also includes the negative class. Table~\ref{tab:positive-pr} splits them into precision and recall, using confusion counts recovered exactly from each run's stored binary macro-F1, positive-class F1, and test supports. For implicit sentiment, sarcasm, and irony, every system has precision below 40\%, so most positive predictions for these labels are false alarms. Table~\ref{tab:budget-detail} gives the exact amount of remaining pragmatic supervision in the targeted budget conditions.
 
 \begin{table*}[t]
 \centering\small
@@ -50,11 +101,41 @@ Phenomenon & Single-task PhoBERT & Target-only joint & Full PhoBERT \\
 \toprule
 System & Implicit & Sarcasm & Irony & Idiom & Code-switch & Mocking \\
 \midrule
+\input{tables/per_head_sd}\\
+\bottomrule
+\end{tabular}
+\caption{Binary macro-F1 by phenomenon, mean $\pm$ sample SD across three seeds. The means match Table~\ref{tab:heads}.}
+\label{tab:heads-sd}
+\end{table*}
+
+\begin{table*}[t]
+\centering\footnotesize
+\begin{tabular}{lrrrrrr}
+\toprule
+System & Implicit & Sarcasm & Irony & Idiom & Code-switch & Mocking \\
+\midrule
 \input{tables/positive_f1}\\
 \bottomrule
 \end{tabular}
 \caption{Positive-class F1, mean $\pm$ SD across three seeds. This complements binary macro-F1 rather than replacing the primary metric.}
 \label{tab:positive-detail}
+\end{table*}
+
+\begin{table*}[t]
+\centering\footnotesize
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+System & Implicit & Sarcasm & Irony & Idiom & Code-switch & Mocking \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Precision}} \\
+\input{tables/positive_precision}\\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Recall}} \\
+\input{tables/positive_recall}\\
+\bottomrule
+\end{tabular}
+\caption{Positive-class precision and recall (0 to 100), mean $\pm$ sample SD across three seeds.}
+\label{tab:positive-pr}
 \end{table*}
 
 \begin{table}[t]
